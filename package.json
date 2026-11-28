@@ -1,0 +1,10 @@
+{
+  "name": "dharmalabs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dharma Labs: personal site with TEJ, a Claude-powered agent that answers questions about Dharma's journey and projects.",
+  "scripts": { "start": "node --env-file-if-exists=.env scripts/dev-server.mjs" },
+  "engines": { "node": "24.x" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.14.0" }
+}

@@ -43,6 +43,7 @@
         <a href="#top">Home</a>
         <a href="#story">Story</a>
         <a href="#building">What I'm building</a>
+        <a href="#tej">TEJ</a>
         <a href="#feed">Feed</a>
       </nav>
       <div class="nav-actions">
@@ -71,7 +72,7 @@
         <p class="body-lg">No polished success story. Just the real process, shared as it happens.</p>
         <div class="cta-row">
           <a href="#story" class="pill pill-primary">Read the story <span aria-hidden="true">↗</span></a>
-          <a href="https://day-0-restoration-advisor.vercel.app/" class="pill pill-ghost" target="_blank" rel="noopener"><span class="live-dot"></span>Try my AI advisor <span aria-hidden="true">↗</span></a>
+          <a href="#tej" class="pill pill-ghost"><span class="live-dot"></span>Or chat with TEJ <span aria-hidden="true">↓</span></a>
         </div>
         <div class="socials-icons">
           <a href="https://www.instagram.com/dharma_vinnakota/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg></a>
@@ -98,6 +99,40 @@
           <p class="stat-sub">AI Restoration Advisor, live</p>
         </div>
       </aside>
+    </section>
+
+    <!-- TEJ: Dharma's AI agent (client: tej.js, server: api/chat.mjs) -->
+    <section id="tej" class="section wrap tej">
+      <div class="tej-intro">
+        <p class="mono-label">My agent</p>
+        <h2>Meet TEJ, <em>my AI agent.</em></h2>
+        <p class="body-lg">Ask TEJ anything about my journey, 0450GARAGE or what I'm building. It knows my story and points you to the right place.</p>
+        <ul class="tej-notes">
+          <li>TEJ is an AI and can make mistakes.</li>
+          <li>It only talks about me and my work, and never makes promises on my behalf.</li>
+          <li>For anything important, message me on <a href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/" target="_blank" rel="noopener">LinkedIn</a>.</li>
+        </ul>
+      </div>
+      <div class="tej-panel" aria-label="Chat with TEJ">
+        <div class="tej-head">
+          <span class="mono-label"><span class="live-dot"></span>TEJ · Dharma's agent</span>
+          <button class="tej-reset" id="tej-reset" type="button" title="Start a new chat">New chat</button>
+        </div>
+        <div class="tej-log" id="tej-log" role="log" aria-live="polite">
+          <div class="msg bot"><p>Hi, I'm TEJ, Dharma's AI agent. Ask me about his story, 0450GARAGE or what he's building.</p></div>
+        </div>
+        <div class="tej-chips" id="tej-chips">
+          <button type="button">What happened after the layoff?</button>
+          <button type="button">What is 0450GARAGE?</button>
+          <button type="button">What is Dharma building with AI?</button>
+          <button type="button">How can I connect with Dharma?</button>
+        </div>
+        <form class="tej-form" id="tej-form" autocomplete="off">
+          <label class="sr-only" for="tej-input">Message TEJ</label>
+          <textarea id="tej-input" rows="1" maxlength="800" placeholder="Ask TEJ about Dharma…" required></textarea>
+          <button class="tej-send" type="submit" aria-label="Send"><span aria-hidden="true">↑</span></button>
+        </form>
+      </div>
     </section>
 
     <!-- STORY -->
@@ -211,6 +246,7 @@
 
   <script src="feed.js"></script>
   <script src="bg.js"></script>
+  <script src="tej.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     // Theme toggle
