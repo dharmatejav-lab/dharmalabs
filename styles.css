@@ -130,7 +130,7 @@ p { color: var(--muted); }
 
 /* Portrait inside the diamond emblem */
 .portrait { position: relative; z-index: 1; width: 58%; aspect-ratio: 4 / 5; margin: 0; }
-.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 57% 30%; display: block; border: 4px solid var(--brown);
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: 4px solid var(--brown);
   box-shadow: 10px 10px 0 var(--brown); background: var(--cream2); }
 .portrait .initials { display: none; }
 .portrait.nophoto img { display: none; }
