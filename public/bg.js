@@ -13,12 +13,12 @@
   let W = 0, H = 0, dpr = 1, items = [];
   let mx = 0, my = 0, tx = 0, ty = 0;           // normalised pointer (-1..1), and its eased value
   let px = -9999, py = -9999;                     // pointer in pixels
-  let colors = { line: "#B9A595", accent: "#A4460F" };
+  let colors = { line: "#B9A595", accent: "#FE710C" };
 
   const readColors = () => {
     const cs = getComputedStyle(document.documentElement);
     colors.line = cs.getPropertyValue("--field").trim() || colors.line;
-    colors.accent = cs.getPropertyValue("--rust").trim() || colors.accent;
+    colors.accent = cs.getPropertyValue("--brand").trim() || colors.accent;
   };
 
   const rand = (a, b) => a + Math.random() * (b - a);

@@ -26,7 +26,7 @@ Then open http://localhost:4600. Without an API key the site works, but TEJ repl
 - `public/index.html`: all page content.
 - `public/feed.js`: the LinkedIn and Instagram posts in the scrolling strip. Paste a post link to add it; the newest 5 of each show automatically.
 - `public/bg.js`: the interactive line background that follows the cursor. It's switched off for visitors who prefer reduced motion.
-- `public/styles.css`: colours and fonts (Cormorant Garamond, Inter and JetBrains Mono; cream and brown with a rust accent; light and dark mode).
+- `public/styles.css`: colours and fonts (Cormorant Garamond, Inter and JetBrains Mono; cream and brown with the logo orange as the accent; light and dark mode).
 - `lib/tej-prompt.mjs`: what TEJ knows and its rules. To teach TEJ something new, add it to "What you know about Dharma".
 
 ## TEJ guardrails
