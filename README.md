@@ -1,6 +1,6 @@
 # Dharma Labs
 
-Personal studio site for Dharma Labs: an independent lab building AI-native products, tools and experiments in public.
+Dharma Labs: building in public after an unexpected career setback. AI experiments, entrepreneurship and 0450GARAGE. "The job ended. The journey didn't."
 
 Plain static HTML and CSS. There is no build step.
 
@@ -14,8 +14,9 @@ Then open http://localhost:8000.
 
 ## Edit
 
-- `index.html`: all content (projects, build log, about, contact). The placeholder projects and links are marked with `#` hrefs.
+- `index.html`: all content (story, 0450GARAGE, projects, build log, follow links). The LinkedIn link is still a `#` placeholder.
 - `styles.css`: theme tokens are at the top (`--accent`, `--bg`, and so on).
+- The theme follows the 0450garage brand: cream and brown, Bebas Neue and Outfit.
 
 ## Deploy
 

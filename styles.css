@@ -122,3 +122,8 @@ p { color: var(--muted); }
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+/* Story pull quote */
+.pull { font-family: var(--f-disp); font-size: clamp(1.8rem, 3.5vw, 2.4rem) !important; line-height: 1.05; color: var(--ink) !important;
+  text-transform: uppercase; border-left: 6px solid var(--fill); padding-left: 18px; margin: 22px 0 !important; }
+.about-body b { color: var(--ink); }
