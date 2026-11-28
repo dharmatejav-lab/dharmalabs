@@ -1,35 +1,53 @@
 /*
   Dharma Labs: social feed shown in the auto-scrolling strip.
-  To update: add your newest post at the top of the list, and delete old ones.
-    type:    "linkedin" or "instagram"
-    account: shown on the card, e.g. "@0450garage"
-    text:    a short excerpt (LinkedIn) or caption (Instagram)
-    image:   optional; for Instagram, put a photo in assets/feed/ and give its path
-    url:     link to the post itself (or the profile until you have one)
-*/
-const LINKEDIN = "https://www.linkedin.com/in/YOUR_LINKEDIN";
-const IG_ME = "https://www.instagram.com/dharma_vinnakota/";
-const IG_GARAGE = "https://www.instagram.com/0450garage/";
 
-window.DL_FEED = [
-  { type: "linkedin",  account: "LinkedIn",          text: "The job ended. The journey didn't. Welcome to Dharma Labs.", url: LINKEDIN },
-  { type: "instagram", account: "@0450garage",       text: "0450GARAGE",          image: "", url: IG_GARAGE },
-  { type: "linkedin",  account: "LinkedIn",          text: "Day 0 of the 0450GARAGE AI challenge: building a restoration advisor.", url: LINKEDIN },
-  { type: "instagram", account: "@dharma_vinnakota", text: "Building in public", image: "", url: IG_ME },
-  { type: "linkedin",  account: "LinkedIn",          text: "December 19, 2025: the day one chapter ended and this one started.", url: LINKEDIN },
-  { type: "instagram", account: "@0450garage",       text: "In the garage",       image: "", url: IG_GARAGE },
+  TO ADD A POST: paste a new line anywhere in the right list. Newest posts are
+  shown first automatically, and only the latest 5 of each list are displayed,
+  so old posts drop off on their own.
+
+  LinkedIn: just the post URL is enough. The date is read from the URL itself.
+            `text` is optional: the first line or hook of the post.
+  Instagram: url, plus optional `image` (a file in assets/feed/) and `text`.
+             Add `date: "YYYY-MM-DD"` so it sorts correctly.
+*/
+const SHOW_LATEST = 5;
+const LINKEDIN_PROFILE = "https://www.linkedin.com/in/dharma-teja-v-5573b61ba/";
+
+window.DL_LINKEDIN = [
+  { url: "https://www.linkedin.com/feed/update/urn:li:activity:7532130340572831744/", text: "" },
+  { url: "https://www.linkedin.com/feed/update/urn:li:activity:7531559919745966080/", text: "" },
+];
+
+window.DL_INSTAGRAM = [
+  { account: "@0450garage",       url: "https://www.instagram.com/0450garage/",       text: "0450GARAGE",         image: "", date: "" },
+  { account: "@dharma_vinnakota", url: "https://www.instagram.com/dharma_vinnakota/", text: "Building in public", image: "", date: "" },
 ];
 
 (function renderFeed() {
   const track = document.getElementById("feed-track");
   if (!track) return;
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // LinkedIn activity IDs embed the post time: top bits = milliseconds since 1970.
+  const liDate = (url) => { const m = /activity[:%3A]+(\d{15,})/i.exec(url); return m ? new Date(Number(BigInt(m[1]) >> 22n)) : null; };
+  const fmt = (d) => d ? d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "";
+  const byNewest = (a, b) => (b.when || 0) - (a.when || 0);
+
+  const li = window.DL_LINKEDIN.map((p) => ({ ...p, type: "linkedin", when: liDate(p.url) })).sort(byNewest).slice(0, SHOW_LATEST);
+  const ig = window.DL_INSTAGRAM.map((p) => ({ ...p, type: "instagram", when: p.date ? new Date(p.date) : null })).sort(byNewest).slice(0, SHOW_LATEST);
+
+  // Alternate LinkedIn / Instagram so the strip mixes both.
+  const items = [];
+  for (let i = 0; i < Math.max(li.length, ig.length); i++) { if (li[i]) items.push(li[i]); if (ig[i]) items.push(ig[i]); }
+
   const patterns = ["", " t2", " t3"];
   const card = (p, i) => p.type === "instagram"
     ? `<a class="tile${p.image ? "" : patterns[i % 3]}" href="${esc(p.url)}" target="_blank" rel="noopener"${p.image ? ` style="background-image:url('${esc(p.image)}')"` : ""}>
-         <svg class="ic badge"><use href="#i-instagram"/></svg><small>${esc(p.account)}</small><span>${esc(p.text)}</span></a>`
+         <svg class="ic badge"><use href="#i-instagram"/></svg><small>${esc(p.account)}</small><span>${esc(p.text || "Instagram")}</span></a>`
     : `<a class="post" href="${esc(p.url)}" target="_blank" rel="noopener">
-         <header><svg class="ic"><use href="#i-linkedin"/></svg><span>${esc(p.account)}</span></header><p>${esc(p.text)}</p><footer>Read on LinkedIn →</footer></a>`;
-  const html = window.DL_FEED.map(card).join("");
-  track.innerHTML = html + html.replace(/<a /g, '<a aria-hidden="true" tabindex="-1" '); // duplicate for a seamless loop
+         <header><svg class="ic"><use href="#i-linkedin"/></svg><span>LinkedIn${p.when ? " · " + fmt(p.when) : ""}</span></header>
+         <p>${esc(p.text || "New post on LinkedIn. Tap to read the full update.")}</p><footer>Read on LinkedIn →</footer></a>`;
+  const html = items.map(card).join("");
+  // Repeat until the strip is wide enough to loop smoothly, then duplicate for a seamless loop.
+  let base = html; while ((base.match(/<a /g) || []).length < 6 && html) base += html;
+  track.innerHTML = base + base.replace(/<a /g, '<a aria-hidden="true" tabindex="-1" ');
 })();

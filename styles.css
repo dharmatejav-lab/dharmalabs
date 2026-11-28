@@ -178,3 +178,5 @@ p { color: var(--muted); }
   text-decoration: none; font-weight: 600; font-size: .9rem; transition: background .15s, color .15s; }
 .feed-follow a:hover { background: var(--fill); color: var(--onfill); }
 .tile.t2 .badge { color: #331C10; }
+.card-links { margin-top: auto; display: flex; gap: 18px; }
+.card-links .card-link { margin-top: 0; }
