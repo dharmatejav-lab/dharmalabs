@@ -14,6 +14,7 @@ const SHOW_LATEST = 5;
 const LINKEDIN_PROFILE = "https://www.linkedin.com/in/dharma-teja-v-5573b61ba/";
 
 window.DL_LINKEDIN = [
+  { url: "https://www.linkedin.com/feed/update/urn:li:activity:7533012669566668800/", text: "The best prompt isn't the longest one. It's the most specific one." },
   { url: "https://www.linkedin.com/feed/update/urn:li:activity:7532847568096206848/", text: "My garage inbox now sorts itself. It still doesn't send a single email without me." },
   { url: "https://www.linkedin.com/feed/update/urn:li:activity:7532713490378100736/", text: "7-Day AI Challenge · Day 1 (Part 2: How I Keep AI Builds From Breaking)" },
   { url: "https://www.linkedin.com/feed/update/urn:li:activity:7532643399427080192/", text: "\"So what have you been doing since the layoff?\" I get asked that a lot." },
