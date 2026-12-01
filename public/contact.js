@@ -1,10 +1,10 @@
-// Enquiry form: sends each enquiry to dharmalabs.contact@gmail.com through FormSubmit
-// (https://formsubmit.co). No keys or server code needed. The endpoint uses
-// FormSubmit's alias for that inbox, so the address isn't in the page source.
-// FormSubmit activates each site address once: the first enquiry from a new
-// domain sends an "Activate Form" email to the inbox, which must be clicked.
+// Enquiry form: sends each enquiry to dharmalabs.contact@gmail.com through Web3Forms
+// (https://web3forms.com), which answers in a second or two. No server code needed.
+// The access key is not a secret: Web3Forms only ever delivers to the inbox it
+// was created for, so it is safe in the page source.
 (() => {
-  const ENDPOINT = "https://formsubmit.co/ajax/483e24c146176144bea82ef72c840835";
+  const ENDPOINT = "https://api.web3forms.com/submit";
+  const ACCESS_KEY = "d85588a6-e842-4baa-905c-0a1c5c6cbba4";
   const form = document.getElementById("enquiry-form");
   if (!form) return;
   const status = document.getElementById("enquiry-status");
@@ -23,10 +23,10 @@
     if (d._honey) return say("Thanks! Your enquiry is on its way.", "ok"); // bot
 
     const payload = {
-      _subject: `New Dharma Labs enquiry: ${d.service} from ${d.name}`,
-      _template: "table",
-      _captcha: "false",
-      _replyto: d.email,
+      access_key: ACCESS_KEY,
+      subject: `New Dharma Labs enquiry: ${d.service} from ${d.name}`,
+      from_name: "Dharma Labs website",
+      replyto: d.email,
       Name: d.name,
       Email: d.email,
       Phone: d.phone || "-",
@@ -39,7 +39,7 @@
     };
 
     form.classList.add("busy");
-    say("Sending… this can take up to a minute, please keep this page open.");
+    say("Sending…");
     try {
       const res = await fetch(ENDPOINT, {
         method: "POST",
@@ -47,7 +47,7 @@
         body: JSON.stringify(payload),
       });
       const out = await res.json().catch(() => ({}));
-      if (!res.ok || String(out.success) !== "true") throw new Error(out.message || res.status);
+      if (!res.ok || out.success !== true) throw new Error(out.message || res.status);
       form.reset();
       say("Thanks! Your enquiry is in. I'll get back to you by email soon.", "ok");
     } catch (err) {
