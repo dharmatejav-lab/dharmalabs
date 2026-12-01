@@ -1,8 +1,10 @@
 // Enquiry form: sends each enquiry to dharmalabs.contact@gmail.com through FormSubmit
-// (https://formsubmit.co). No keys or server code needed. FormSubmit asks for a
-// one-time activation from that inbox on the very first submission.
+// (https://formsubmit.co). No keys or server code needed. The endpoint uses
+// FormSubmit's alias for that inbox, so the address isn't in the page source.
+// FormSubmit activates each site address once: the first enquiry from a new
+// domain sends an "Activate Form" email to the inbox, which must be clicked.
 (() => {
-  const ENDPOINT = "https://formsubmit.co/ajax/dharmalabs.contact@gmail.com";
+  const ENDPOINT = "https://formsubmit.co/ajax/483e24c146176144bea82ef72c840835";
   const form = document.getElementById("enquiry-form");
   if (!form) return;
   const status = document.getElementById("enquiry-status");
