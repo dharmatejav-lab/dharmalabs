@@ -39,7 +39,7 @@
     };
 
     form.classList.add("busy");
-    say("Sending…");
+    say("Sending… this can take up to a minute, please keep this page open.");
     try {
       const res = await fetch(ENDPOINT, {
         method: "POST",
