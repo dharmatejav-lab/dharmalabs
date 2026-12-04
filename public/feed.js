@@ -14,6 +14,11 @@ const SHOW_LATEST = 5;
 const LINKEDIN_PROFILE = "https://www.linkedin.com/in/dharma-teja-v-5573b61ba/";
 
 window.DL_LINKEDIN = [
+  { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-dharmalabs-aiagents-share-7534469485970411520-Y3ZP/", text: "Dharma Labs has its own home: dharmalabs.in" },
+  { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_rag-buildinpublic-ai-share-7534180784463732736-Tf2w/", text: "Got my local LinkedIn RAG app running on my Mac today." },
+  { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_googlecloud-gemini-agentstudio-share-7534147574321205249-XCNv/", text: "Lab 3: Get Started with Agent Studio" },
+  { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-aiautomation-share-7533941525102170112-nDvs/", text: "7-Day AI Challenge · Day 5" },
+  { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-googlecloud-gemini-share-7533794923876327424-argE/", text: "Google Cloud Technical Series · Lab 1" },
   { url: "https://www.linkedin.com/feed/update/urn:li:activity:7533012669566668800/", text: "The best prompt isn't the longest one. It's the most specific one." },
   { url: "https://www.linkedin.com/feed/update/urn:li:activity:7532847568096206848/", text: "My garage inbox now sorts itself. It still doesn't send a single email without me." },
   { url: "https://www.linkedin.com/feed/update/urn:li:activity:7532713490378100736/", text: "7-Day AI Challenge · Day 1 (Part 2: How I Keep AI Builds From Breaking)" },
@@ -33,7 +38,7 @@ window.DL_INSTAGRAM = [
   if (!track) return;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // LinkedIn activity IDs embed the post time: top bits = milliseconds since 1970.
-  const liDate = (url) => { const m = /activity[:%3A]+(\d{15,})/i.exec(url); return m ? new Date(Number(BigInt(m[1]) >> 22n)) : null; };
+  const liDate = (url) => { const m = /(?:activity|share)[:%3A-]+(\d{15,})/i.exec(url); return m ? new Date(Number(BigInt(m[1]) >> 22n)) : null; };
   const fmt = (d) => d ? d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "";
   const byNewest = (a, b) => (b.when || 0) - (a.when || 0);
 
