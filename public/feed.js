@@ -14,6 +14,7 @@ const SHOW_LATEST = 5;
 const LINKEDIN_PROFILE = "https://www.linkedin.com/in/dharma-teja-v-5573b61ba/";
 
 window.DL_LINKEDIN = [
+  { url: "https://www.linkedin.com/feed/update/urn:li:activity:7534629237014728704/", text: "7-Day AI Challenge · Day 6" },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-dharmalabs-aiagents-share-7534469485970411520-Y3ZP/", text: "Dharma Labs has its own home: dharmalabs.in" },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_rag-buildinpublic-ai-share-7534180784463732736-Tf2w/", text: "Got my local LinkedIn RAG app running on my Mac today." },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_googlecloud-gemini-agentstudio-share-7534147574321205249-XCNv/", text: "Lab 3: Get Started with Agent Studio" },
