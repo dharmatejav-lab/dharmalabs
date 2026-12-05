@@ -14,6 +14,7 @@ const SHOW_LATEST = 5;
 const LINKEDIN_PROFILE = "https://www.linkedin.com/in/dharma-teja-v-5573b61ba/";
 
 window.DL_LINKEDIN = [
+  { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-claudeai-share-7534884516998447104-xTVA/", text: "An agent isn't a smarter chatbot. It's a job you hand off, with a line it won't cross." },
   { url: "https://www.linkedin.com/feed/update/urn:li:activity:7534629237014728704/", text: "My first RAG draft sounded like every other AI post. Day 6 was about fixing that." },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-dharmalabs-aiagents-share-7534469485970411520-Y3ZP/", text: "Dharma Labs has its own home: dharmalabs.in" },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_rag-buildinpublic-ai-share-7534180784463732736-Tf2w/", text: "Got my local LinkedIn RAG app running on my Mac today." },
