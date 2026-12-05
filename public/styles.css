@@ -132,6 +132,9 @@ p { color: var(--muted); }
 .card:hover { border-color: var(--ink); transform: translateY(-3px); }
 .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 34px; }
 .card p { font-size: .97rem; }
+.card .stop { margin-top: 14px; font-size: .9rem; color: var(--muted); }
+.card .stop strong { color: var(--ink); font-weight: 600; }
+.agents-sub { margin-top: 56px; margin-bottom: -14px; }
 .status { font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; border: 1px solid; }
 .status.live { color: var(--ok); }
 .status.beta { color: var(--warn); }

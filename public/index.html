@@ -44,6 +44,7 @@
         <a href="#top">Home</a>
         <a href="#story">Story</a>
         <a href="#building">What I'm building</a>
+        <a href="#agents">Agents</a>
         <a href="#tej">TEJ</a>
         <a href="#feed">Feed</a>
         <a href="#contact">Work with me</a>
@@ -97,8 +98,8 @@
         </div>
         <div class="stat">
           <p class="mono-label">Shipped</p>
-          <p class="stat-big">Day 0</p>
-          <p class="stat-sub">AI Restoration Advisor, live</p>
+          <p class="stat-big">6 agents</p>
+          <p class="stat-sub">Day 7, each with a stop line</p>
         </div>
       </aside>
     </section>
@@ -222,19 +223,71 @@
           <p>An agent that answers garage enquiries only from a policy document and hands off to a human when it isn't sure. It saves a draft reply and never sends on its own.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="mono-label">Day 7</span><span class="status wip">In the lab</span></div>
-          <h3>Three agents</h3>
-          <p>Next up: three agents that each get a goal, tools and guardrails. Planned: a daily research brief, a lead-scoring agent and an enquiry-logging agent.</p>
-          <span class="card-links"><a href="#follow">Follow along →</a></span>
+          <div class="card-top"><span class="mono-label">Day 7</span><span class="status live">Shipped</span></div>
+          <h3>Six agents</h3>
+          <p>Three agents on Claude for my networking and files, and three in n8n for Dharma Labs enquiries. Each has a goal, tools and a line it won't cross.</p>
+          <span class="card-links"><a href="#agents">See the agents →</a></span>
+        </article>
+      </div>
+    </section>
+
+    <!-- AGENTS -->
+    <section id="agents" class="section wrap">
+      <p class="mono-label">04 · Agents</p>
+      <h2>Agents with <em>a stop line.</em></h2>
+      <p class="body-lg narrow">Day 7 of the 7-Day AI Challenge was about giving AI a goal instead of a prompt. Each of these six agents has a goal, tools, and one thing it will never do. That stop line is what makes it safe to run when nobody is watching.</p>
+
+      <p class="mono-label agents-sub">Claude agents · networking and files</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Nightly</span><span class="status live">Live</span></div>
+          <h3>Networking Drafter</h3>
+          <p>Finds new intros in the GrowthSchool community that include a LinkedIn link and drafts a personal connection note for each.</p>
+          <p class="stop"><strong>Stop line:</strong> it drafts. It never sends.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Morning</span><span class="status live">Live</span></div>
+          <h3>Networking Sender</h3>
+          <p>Sends only the notes I've ticked, after checking the profile name matches. 13 connection requests so far, and I reviewed every note first.</p>
+          <p class="stop"><strong>Stop line:</strong> it stops on a CAPTCHA or a weekly-limit warning.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Weekly</span><span class="status beta">In progress</span></div>
+          <h3>Drive Organiser</h3>
+          <p>Sorts loose files in my Google Drive into 7 home folders. The Drive connector can refuse to move files it didn't create, so it still falls back to clicking through Drive.</p>
+          <p class="stop"><strong>Stop line:</strong> it never deletes anything. It only lists what could be trashed.</p>
+        </article>
+      </div>
+
+      <p class="mono-label agents-sub">n8n agents · the Dharma Labs inbox</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Daily · 10am</span><span class="status beta">Prototype</span></div>
+          <h3>Daily Research Agent</h3>
+          <p>Finds the top 5 AI and small-business automation stories each morning and saves them as a draft email. Its first run invented stories because the search returned nothing, so it now uses only real results.</p>
+          <p class="stop"><strong>Stop line:</strong> it saves a draft, never sends, and says so when it finds nothing real.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Per enquiry</span><span class="status beta">Prototype</span></div>
+          <h3>Lead Scoring Agent</h3>
+          <p>Scores each website enquiry out of 100, checks what is public about the business, and drafts a reply for me. The AI judges; code does the maths and applies the caps.</p>
+          <p class="stop"><strong>Stop line:</strong> the draft comes to me only. It never contacts the lead.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Per enquiry</span><span class="status beta">Prototype</span></div>
+          <h3>Enquiry Logging Agent</h3>
+          <p>Logs every enquiry as one row with urgency, category and a one-line summary. Code checks every field before anything is written.</p>
+          <p class="stop"><strong>Stop line:</strong> insert-only, with no email actions at all.</p>
         </article>
       </div>
     </section>
 
     <!-- BUILD LOG -->
     <section id="log" class="section wrap">
-      <p class="mono-label">04 · Build log</p>
+      <p class="mono-label">05 · Build log</p>
       <h2>Notes from <em>the journey.</em></h2>
       <ul class="log">
+        <li><time class="mono-label">Dec 2026</time><a href="#agents">Day 7: six agents, each with a goal and a line it won't cross</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534629237014728704/" target="_blank" rel="noopener">Day 6: my first RAG draft sounded generic, so I taught it my voice</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-dharmalabs-aiagents-share-7534469485970411520-Y3ZP/" target="_blank" rel="noopener">Dharma Labs gets its own home: dharmalabs.in</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_rag-buildinpublic-ai-share-7534180784463732736-Tf2w/" target="_blank" rel="noopener">A local RAG app to draft LinkedIn posts in my own voice</a><span class="arrow">→</span></li>
@@ -256,7 +309,7 @@
     <!-- FEED: posts come from feed.js -->
     <section id="feed" class="section">
       <div class="wrap">
-        <p class="mono-label">05 · On the feed</p>
+        <p class="mono-label">06 · On the feed</p>
         <h2>Latest from LinkedIn <em>&amp; Instagram.</em></h2>
         <p class="body-lg narrow">What I'm sharing as I build. Hover to pause, click any post to open it.</p>
       </div>
@@ -271,7 +324,7 @@
     <!-- CONTACT: enquiry form, sent by contact.js -->
     <section id="contact" class="section wrap split contact">
       <div>
-        <p class="mono-label">06 · Work with me</p>
+        <p class="mono-label">07 · Work with me</p>
         <h2>Have something to build? <em>Let's talk.</em></h2>
         <p class="body-lg">I build practical AI tools for small businesses, the same way I'm building them for 0450GARAGE. Tell me what you need and I'll reply by email.</p>
         <ul class="services">
