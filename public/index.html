@@ -251,6 +251,12 @@
           <p>A Make scenario for 0450GARAGE. One row per part per dealer, with only the dealer facts I've confirmed. Gemini drafts a short parts enquiry into a sheet, and I send it myself. A Review tab blocks any draft with a price, a promise to buy, a deadline or a dealer claim about stock.</p>
           <p class="stop"><strong>Tested on four made-up dealers:</strong> two drafts came back ready and two were held back for more research. An unverified stock claim was left out, and two deliberately bad drafts were blocked. No real dealers or vehicles yet, and it doesn't read replies.</p>
         </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Workbook 08</span><span class="status beta">Prototype</span></div>
+          <h3>Email to Tasks</h3>
+          <p>A Make scenario for 0450GARAGE. An email goes to Gemini, which pulls out a title, owner, due date and priority. A Review tab checks the result, and only a clean one becomes a Notion task marked To review. Make never sends or completes anything.</p>
+          <p class="stop"><strong>Tested on four made-up emails:</strong> one became a Notion task, one newsletter was ignored, and two vague ones (no owner, or two actions) were held for me. My first version of the check wrongly passed all four, so I moved the parsing into the sheet and re-ran it. No real task emails yet, and it reads a sheet, not Gmail.</p>
+        </article>
       </div>
     </section>
 
@@ -323,6 +329,7 @@
       <p class="mono-label">05 · Build log</p>
       <h2>Notes from <em>the journey.</em></h2>
       <ul class="log">
+        <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 08: email to tasks, where a check I hadn't tested said all good and was wrong</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 04: a parts-dealer tracker that drafts the enquiry and never promises a price</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 12: the AI drafts, the code enforces. A content engine for 0450GARAGE</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_generativeai-rag-llm-share-7535704765138227201-E1wM/" target="_blank" rel="noopener">Masai AI Residency, Session 2: hallucination, RAG limits and structured output</a><span class="arrow">→</span></li>
