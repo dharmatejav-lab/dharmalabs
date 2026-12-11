@@ -258,6 +258,12 @@
           <p class="stop"><strong>Tested on four made-up emails:</strong> one became a Notion task, one newsletter was ignored, and two vague ones (no owner, or two actions) were held for me. My first version of the check wrongly passed all four, so I moved the parsing into the sheet and re-ran it. No real task emails yet, and it reads a sheet, not Gmail.</p>
         </article>
         <article class="card">
+          <div class="card-top"><span class="mono-label">Workbook 01</span><span class="status beta">Prototype</span></div>
+          <h3>Inbox Triage</h3>
+          <p>A Make scenario for 0450GARAGE. An enquiry email goes to Gemini, which gives it a category, a priority and a reason, and drafts a short reply only when it is safe. A Review tab checks it in code. Money, legal, complaints and bank details get no draft and come to me. I send any reply myself, and Make never sends anything.</p>
+          <p class="stop"><strong>Tested on four made-up emails:</strong> two got drafts and two (an angry refund demand, a bank-details change) were held for me with no draft. A visit request was first marked Routine, my first fix overcorrected a simple question into Important, and a second rule fixed both. It reads a sheet, not Gmail, and each email was run once after the fix.</p>
+        </article>
+        <article class="card">
           <div class="card-top"><span class="mono-label">Workbook 05</span><span class="status beta">Prototype</span></div>
           <h3>Meeting Notes</h3>
           <p>A Make scenario for 0450GARAGE. A call transcript goes to Gemini, which writes labelled notes: summary, decisions, action items with owner and deadline, open questions and risks. A Review tab splits them up and flags anything unclear or sensitive. I read the notes before anyone else sees them, and Make never sends anything.</p>
@@ -341,6 +347,7 @@
       <p class="mono-label">05 · Build log</p>
       <h2>Notes from <em>the journey.</em></h2>
       <ul class="log">
+        <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 01: inbox triage where fixing one miss broke another</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 10: ad copy that kept invented claims out, but called me an expert anyway</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 05: meeting notes that missed a to-do the first time, fixed with one rule</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 08: email to tasks, where a check I hadn't tested said all good and was wrong</a><span class="arrow">→</span></li>
