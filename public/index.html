@@ -258,6 +258,12 @@
           <p class="stop"><strong>Tested on four made-up emails:</strong> one became a Notion task, one newsletter was ignored, and two vague ones (no owner, or two actions) were held for me. My first version of the check wrongly passed all four, so I moved the parsing into the sheet and re-ran it. No real task emails yet, and it reads a sheet, not Gmail.</p>
         </article>
         <article class="card">
+          <div class="card-top"><span class="mono-label">Workbook 02</span><span class="status beta">Prototype</span></div>
+          <h3>Invoice Processing</h3>
+          <p>A sheet-based invoice checker for 0450GARAGE. An invoice row goes to an AI extraction (vendor, date, invoice number, category, amount, GST, total). A Review tab checks it in code. I approve any payment myself, and nothing pays on its own. It never invents a vendor, date or amount, never adds a personal item to a business total and never updates bank details.</p>
+          <p class="stop"><strong>Tested on four made-up invoices:</strong> a duplicate, a cash receipt with no GST or invoice number, and a bank-change invoice with a personal lunch were held for me. My first check flagged the clean invoice because it looked for the word "bank" and the note said "No bank change", so I tightened it to the risky phrases and re-ran all four. The extraction was done in Claude following the prompt format, not yet through Make and Gemini, and it has not seen a real receipt.</p>
+        </article>
+        <article class="card">
           <div class="card-top"><span class="mono-label">Workbook 01</span><span class="status beta">Prototype</span></div>
           <h3>Inbox Triage</h3>
           <p>A Make scenario for 0450GARAGE. An enquiry email goes to Gemini, which gives it a category, a priority and a reason, and drafts a short reply only when it is safe. A Review tab checks it in code. Money, legal, complaints and bank details get no draft and come to me. I send any reply myself, and Make never sends anything.</p>
@@ -347,6 +353,8 @@
       <p class="mono-label">05 · Build log</p>
       <h2>Notes from <em>the journey.</em></h2>
       <ul class="log">
+        <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 02: an invoice checker where the word "bank" flagged the clean invoice</a><span class="arrow">→</span></li>
+        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/recent-activity/all/" target="_blank" rel="noopener">Masai AI Residency, Session 3 (Lab): write the PRD before any code</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 01: inbox triage where fixing one miss broke another</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 10: ad copy that kept invented claims out, but called me an expert anyway</a><span class="arrow">→</span></li>
         <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 05: meeting notes that missed a to-do the first time, fixed with one rule</a><span class="arrow">→</span></li>
