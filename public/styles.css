@@ -126,6 +126,10 @@ p { color: var(--muted); }
 .steps p { font-size: .98rem; }
 
 /* Cards */
+.group-label { margin-top: 56px; }
+.cards-group:first-of-type .group-label { margin-top: 40px; }
+.group-note { color: var(--muted); margin-top: 6px; }
+.cards-group .cards { margin-top: 20px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 40px; }
 .card { background: var(--card); backdrop-filter: blur(6px); border: 1px solid var(--line); border-radius: 18px; padding: 26px;
   display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
