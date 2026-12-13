@@ -14,6 +14,8 @@ const SHOW_LATEST = 5;
 const LINKEDIN_PROFILE = "https://www.linkedin.com/in/dharma-teja-v-5573b61ba/";
 
 window.DL_LINKEDIN = [
+  { url: "https://www.linkedin.com/feed/update/urn:li:activity:7537787746321551360/", text: "Four resumes. None decided by AI." },
+  { url: "https://www.linkedin.com/feed/update/urn:li:activity:7537738487270387712/", text: "AI Orchestrator Program · Day 0" },
   { url: "https://www.linkedin.com/feed/update/urn:li:share:7537405313784717312/", text: "Workbook 02: an invoice checker where the word \"bank\" flagged the clean invoice" },
   { url: "https://www.linkedin.com/feed/update/urn:li:share:7537200907269255169/", text: "Masai AI Residency, Session 3 (Lab): write the PRD before any code" },
   { url: "https://www.linkedin.com/feed/update/urn:li:share:7536021938335518720/", text: "The AI drafts, the code enforces. A content engine for 0450GARAGE" },
