@@ -14,6 +14,9 @@ const SHOW_LATEST = 5;
 const LINKEDIN_PROFILE = "https://www.linkedin.com/in/dharma-teja-v-5573b61ba/";
 
 window.DL_LINKEDIN = [
+  { url: "https://www.linkedin.com/feed/update/urn:li:share:7537405313784717312/", text: "Workbook 02: an invoice checker where the word \"bank\" flagged the clean invoice" },
+  { url: "https://www.linkedin.com/feed/update/urn:li:share:7537200907269255169/", text: "Masai AI Residency, Session 3 (Lab): write the PRD before any code" },
+  { url: "https://www.linkedin.com/feed/update/urn:li:share:7536021938335518720/", text: "The AI drafts, the code enforces. A content engine for 0450GARAGE" },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_generativeai-rag-llm-share-7535704765138227201-E1wM/", text: "Masai AI Residency · Online Session 2" },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-growthschool-share-7535700037104812032-izqm/", text: "7-Day AI Challenge: certificate of completion" },
   { url: "https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-generativeai-share-7535342093104259072--c92/", text: "Masai AI Residency · Online Session 1" },
