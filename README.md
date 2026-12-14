@@ -2,7 +2,7 @@
 
 Dharma Labs: building in public after an unexpected career setback. AI experiments, entrepreneurship and 0450GARAGE. "The job ended. The journey didn't."
 
-The site is static HTML, CSS and JavaScript in `public/`. TEJ, the AI agent, runs as a Vercel function in `api/`.
+The site is static HTML, CSS and JavaScript in `public/`. TEJ, the AI agent, runs as a Vercel function in `api/`. The home page is client-first (services, proof, enquiry); every build lives in the filterable archive at `/building`, driven by `public/entries.js`.
 
 ## Run locally
 
@@ -23,11 +23,16 @@ Then open http://localhost:4600. Without an API key the site works, but TEJ repl
 
 ## Edit
 
-- `public/index.html`: all page content.
-- `public/feed.js`: the LinkedIn and Instagram posts in the scrolling strip. Paste a post link to add it; the newest 5 of each show automatically.
+- `public/index.html`: client-first home page (hero, services, proof, TEJ, guardrails, process, story, latest, FAQ, enquiry).
+- `public/entries.js`: the building archive data. Add one entry object and it appears in `/building` automatically, and in the home "Latest from the lab" if recent. No home page edit needed.
+- `public/building.html` + `public/archive.js`: archive page and filters.
+- `public/story.html`: full story and 0450GARAGE narrative.
+- `public/contact.js`: enquiry form. Sends to Dharma's inbox via Web3Forms; nothing is auto-sent to enquirers.
+- `public/feed.js`: LinkedIn/Instagram post lists (kept for links; the feed strip is retired from the home page).
 - `public/bg.js`: the interactive line background that follows the cursor. It's switched off for visitors who prefer reduced motion.
-- `public/styles.css`: colours and fonts (Cormorant Garamond, Inter and JetBrains Mono; cream and brown with the logo orange as the accent; light and dark mode).
-- `lib/tej-prompt.mjs`: what TEJ knows and its rules. To teach TEJ something new, add it to "What you know about Dharma".
+- `public/styles.css`: all styles, cream/brown palette with rust accent, light and dark themes.
+- `lib/tej-prompt.mjs`: what TEJ knows and its guardrails.
+- `npm test`: PRD acceptance checks (archive counts, section order, guardrails, no invented claims).
 
 ## TEJ guardrails
 

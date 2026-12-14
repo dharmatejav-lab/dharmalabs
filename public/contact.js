@@ -1,7 +1,8 @@
-// Enquiry form: sends each enquiry to dharmalabs.contact@gmail.com through Web3Forms
-// (https://web3forms.com), which answers in a second or two. No server code needed.
-// The access key is not a secret: Web3Forms only ever delivers to the inbox it
-// was created for, so it is safe in the page source.
+// Enquiry form: sends each enquiry to Dharma's inbox through Web3Forms
+// (https://web3forms.com), the same pattern as before. It emails Dharma
+// only; nothing is auto-sent to the enquirer. Any reply is drafted for
+// Dharma's approval first. The access key is not a secret: Web3Forms
+// only ever delivers to the inbox it was created for.
 (() => {
   const ENDPOINT = "https://api.web3forms.com/submit";
   const ACCESS_KEY = "d85588a6-e842-4baa-905c-0a1c5c6cbba4";
@@ -9,32 +10,34 @@
   if (!form) return;
   const status = document.getElementById("enquiry-status");
   const say = (msg, kind) => { status.textContent = msg; status.className = "enquiry-status " + (kind || ""); };
+  const validContact = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || v.replace(/[^\d]/g, "").length >= 7;
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     form.querySelectorAll(".invalid").forEach((el) => el.classList.remove("invalid"));
-    const bad = [...form.querySelectorAll("[required]")].filter((el) => !el.checkValidity());
+    const d = Object.fromEntries(new FormData(form));
+    const bad = [];
+    if (!String(d.name || "").trim()) bad.push(form.elements.name);
+    if (!validContact(String(d.contact || "").trim())) bad.push(form.elements.contact);
+    if (!String(d.task || "").trim()) bad.push(form.elements.task);
     if (bad.length) {
       bad.forEach((el) => el.classList.add("invalid"));
       bad[0].focus();
-      return say("Please fill in your name, a valid email, what you need, and a short message.", "err");
+      return say("Please add your name, a valid email or WhatsApp number, and the task you want handled. Nothing was sent.", "err");
     }
-    const d = Object.fromEntries(new FormData(form));
     if (d._honey) return say("Thanks! Your enquiry is on its way.", "ok"); // bot
 
     const payload = {
       access_key: ACCESS_KEY,
-      subject: `New Dharma Labs enquiry: ${d.service} from ${d.name}`,
+      subject: `New Dharma Labs enquiry: ${d.service || "General"} from ${d.name}`,
       from_name: "Dharma Labs website",
-      replyto: d.email,
+      replyto: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.contact.trim()) ? d.contact.trim() : undefined,
       Name: d.name,
-      Email: d.email,
-      Phone: d.phone || "-",
       Business: d.business || "-",
-      Service: d.service,
-      Budget: d.budget || "Not sure yet",
-      Timeline: d.timeline || "Flexible",
-      Message: d.message,
+      Contact: d.contact,
+      Service: d.service || "-",
+      Task: d.task,
+      "Handled today": d.today || "-",
       Page: location.href,
     };
 
@@ -49,10 +52,10 @@
       const out = await res.json().catch(() => ({}));
       if (!res.ok || out.success !== true) throw new Error(out.message || res.status);
       form.reset();
-      say("Thanks! Your enquiry is in. I'll get back to you by email soon.", "ok");
+      say("Thanks! Your enquiry is in. I'll read it myself and reply — nothing is auto-sent. [CONFIRM response-time wording]", "ok");
     } catch (err) {
       console.error("Enquiry failed:", err);
-      say("Sorry, that didn't send. Please email dharmalabs.contact@gmail.com directly.", "err");
+      say("Sorry, that didn't send. Please try again, or message me on LinkedIn.", "err");
     } finally {
       form.classList.remove("busy");
     }

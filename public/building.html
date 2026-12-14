@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Building — Dharma Labs archive</title>
+  <meta name="description" content="Every Dharma Labs build in one filterable archive: challenge days, workbooks, agents, sessions and other projects, with honest status labels." />
+  <meta name="theme-color" content="#F3ECE3" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>try { const t = localStorage.getItem('dl-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  </svg>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="/" class="logo" aria-label="Dharma Labs home">
+        <img class="logo-img on-light" src="assets/brand/logo-light.png" alt="Dharma Labs" width="184" height="38" />
+        <img class="logo-img on-dark" src="assets/brand/logo-dark.png" alt="" aria-hidden="true" width="184" height="38" />
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/#services">Services</a>
+        <a href="/#proof">Proof</a>
+        <a href="building.html">Building</a>
+        <a href="story.html">Story</a>
+        <a href="/#tej">Ask TEJ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="ic ic-moon"><use href="#i-moon"/></svg><svg class="ic ic-sun"><use href="#i-sun"/></svg>
+        </button>
+        <a href="/#contact" class="pill pill-primary">Start an enquiry</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section wrap archive-head">
+      <p class="mono-label">Building archive</p>
+      <h1>Experiments, projects, <em>lessons.</em></h1>
+      <p class="body-lg narrow">Everything I'm building, in one place. Maybe some ideas will work. Maybe some won't. I'll learn, adapt and keep building. Statuses stay honest: prototypes are labelled prototype, and workbook builds were tested on made-up data.</p>
+      <div class="filters" role="group" aria-label="Filter by type" id="type-filters"></div>
+      <div class="filters filters-status" role="group" aria-label="Filter by status" id="status-filters"></div>
+      <p class="archive-count mono-label" id="archive-count" role="status" aria-live="polite"></p>
+      <div class="cards" id="archive-cards"></div>
+      <p class="archive-empty" id="archive-empty" hidden>No entries match those filters. <button type="button" class="link-btn" id="archive-clear">Clear filters</button></p>
+      <div class="cta-row"><a href="/#contact" class="pill pill-primary">Start an enquiry →</a><a href="/" class="pill pill-ghost">Back home</a></div>
+    </section>
+  </main>
+  <script src="entries.js"></script>
+  <script src="archive.js"></script>
+  <footer class="footer wrap">
+    <a href="/" class="logo" aria-label="Dharma Labs home"><img class="logo-img sm on-light" src="assets/brand/logo-light.png" alt="Dharma Labs" width="146" height="30" /><img class="logo-img sm on-dark" src="assets/brand/logo-dark.png" alt="" aria-hidden="true" width="146" height="30" /></a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="building.html">Building</a>
+      <a href="story.html">Story</a>
+      <a href="/#tej">Ask TEJ</a>
+      <a href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/dharma_vinnakota/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.instagram.com/0450garage/" target="_blank" rel="noopener">@0450garage</a>
+      <a href="https://github.com/dharmatejav-lab" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <span class="mono-label">© <span id="year"></span> · The job ended. The journey didn't.</span>
+  </footer>
+  <script src="bg.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

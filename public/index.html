@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dharma Labs</title>
-  <meta name="description" content="Dharma Labs: building in public after an unexpected career setback. AI experiments, entrepreneurship and 0450GARAGE." />
+  <title>Dharma Labs — Websites, AI assistants and automations for small businesses</title>
+  <meta name="description" content="Dharma Labs builds websites, guardrailed AI assistants and inbox automations for small businesses, remotely and worldwide. The AI does the busywork; a person approves anything that matters." />
   <meta property="og:title" content="Dharma Labs" />
-  <meta property="og:description" content="The job ended. The journey didn't. Build. Learn. Experiment. Repeat." />
+  <meta property="og:description" content="Websites, AI assistants and automations for small businesses. Build. Learn. Experiment. Repeat." />
   <meta property="og:image" content="assets/dharma.jpg" />
   <meta name="theme-color" content="#F3ECE3" />
   <link rel="icon" href="favicon.png" type="image/png" />
@@ -16,15 +16,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script>
-    // Apply saved theme before paint (storage may be blocked; ignore errors).
     try { const t = localStorage.getItem('dl-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
 </head>
 <body>
-  <!-- Interactive line-field background -->
   <canvas id="bg" aria-hidden="true"></canvas>
-
-  <!-- Icon sprites -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
     <symbol id="i-snapchat" viewBox="0 0 24 24"><path d="M12 3c-3 0-5 2.2-5 5v2.2c-.6.2-1.4.1-2 .3.3.9 1.6 1.2 1.9 1.6-.6 1.6-2 2.9-3.9 3.4.4.9 1.7.9 2.6 1.1.2.5.2 1.2.6 1.4.8.2 1.7-.3 2.6 0 1 .3 1.8 1.5 3.2 1.5s2.2-1.2 3.2-1.5c.9-.3 1.8.2 2.6 0 .4-.2.4-.9.6-1.4.9-.2 2.2-.2 2.6-1.1-1.9-.5-3.3-1.8-3.9-3.4.3-.4 1.6-.7 1.9-1.6-.6-.2-1.4-.1-2-.3V8c0-2.8-2-5-5-5z"/></symbol>
@@ -40,43 +36,41 @@
         <img class="logo-img on-light" src="assets/brand/logo-light.png" alt="Dharma Labs" width="184" height="38" />
         <img class="logo-img on-dark" src="assets/brand/logo-dark.png" alt="" aria-hidden="true" width="184" height="38" />
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main">
         <a href="#top">Home</a>
-        <a href="#story">Story</a>
-        <a href="#building">What I'm building</a>
-        <a href="#agents">Agents</a>
-        <a href="#tej">TEJ</a>
-        <a href="#feed">Feed</a>
-        <a href="#contact">Work with me</a>
+        <a href="#services">Services</a>
+        <a href="#proof">Proof</a>
+        <a href="building.html">Building</a>
+        <a href="story.html">Story</a>
+        <a href="#tej">Ask TEJ</a>
       </nav>
       <div class="nav-actions">
         <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
           <svg class="ic ic-moon"><use href="#i-moon"/></svg><svg class="ic ic-sun"><use href="#i-sun"/></svg>
         </button>
-        <a href="#follow" class="pill pill-primary">Follow me</a>
+        <a href="#contact" class="pill pill-primary">Start an enquiry</a>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- HERO -->
+    <!-- HERO: offer first -->
     <section class="hero wrap">
       <div class="hero-main">
         <div class="intro">
           <img class="avatar" src="assets/avatar.jpg" alt="Dharma" width="96" height="96" />
           <div>
             <p class="hello">Hello, I am Dharma!</p>
-            <p class="mono-label">Founder, 0450GARAGE · Ex-Verizon · Building in public</p>
+            <p class="mono-label">Dharma Labs · Remote, worldwide</p>
           </div>
         </div>
-        <h1>The job ended. <em>The journey didn't.</em></h1>
-        <p class="body-lg">On December 19, 2025, after years of growing from Engineer to SDE II, my job ended without warning. I didn't have a clear plan, so I started building.</p>
-        <p class="body-lg">Dharma Labs is where I document it: AI experiments, entrepreneurship, building 0450GARAGE, and figuring out life after an unexpected career setback.</p>
-        <p class="body-lg">No polished success story. Just the real process, shared as it happens.</p>
+        <h1>Websites, AI assistants and automations <em>for small businesses.</em></h1>
+        <p class="body-lg">I'm Dharma, an ex-Verizon backend engineer. I build practical tools the same way I'm building them for 0450GARAGE — the AI does the busywork, a person approves anything that matters.</p>
         <div class="cta-row">
-          <a href="#story" class="pill pill-primary">Read the story <span aria-hidden="true">↗</span></a>
-          <a href="#tej" class="pill pill-ghost"><span class="live-dot"></span>Or chat with TEJ <span aria-hidden="true">↓</span></a>
+          <a href="#contact" class="pill pill-primary">Start an enquiry <span aria-hidden="true">→</span></a>
+          <a href="#proof" class="pill pill-ghost">See examples <span aria-hidden="true">↓</span></a>
         </div>
+        <p class="story-line"><a href="story.html">The job ended. The journey didn't. Read the story →</a></p>
         <div class="socials-icons">
           <a href="https://www.instagram.com/dharma_vinnakota/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg></a>
           <a href="https://www.snapchat.com/add/dtej_44" target="_blank" rel="noopener" aria-label="Snapchat"><svg class="ic"><use href="#i-snapchat"/></svg></a>
@@ -84,41 +78,89 @@
           <a href="https://github.com/dharmatejav-lab" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
         </div>
       </div>
-
       <aside class="stats">
-        <div class="stat">
-          <p class="mono-label">Experience</p>
-          <p class="stat-big">SDE II</p>
-          <p class="stat-sub">Software engineer, now building solo</p>
-        </div>
-        <div class="stat">
-          <p class="mono-label">Building</p>
-          <p class="stat-big">0450GARAGE</p>
-          <p class="stat-sub">An automotive restoration brand</p>
-        </div>
-        <div class="stat">
-          <p class="mono-label">Shipped</p>
-          <p class="stat-big">6 agents</p>
-          <p class="stat-sub">Day 7, each with a stop line</p>
-        </div>
-        <div class="stat">
-          <p class="mono-label">Certified</p>
-          <p class="stat-big">7-Day AI</p>
-          <p class="stat-sub">GrowthSchool challenge · <a href="https://api.growthschool.io/certificate/1d3146b3-02fd-4b5c-810c-7648c38de068" target="_blank" rel="noopener">verify certificate</a></p>
-        </div>
+        <div class="stat"><p class="mono-label">Experience</p><p class="stat-big">Ex-Verizon</p><p class="stat-sub">Backend engineer, Engineer to SDE II, nearly 4 years in production systems</p></div>
+        <div class="stat"><p class="mono-label">How I build</p><p class="stat-big">Human approves</p><p class="stat-sub">Nothing auto-sends. Every agent has a stop line</p></div>
+        <div class="stat"><p class="mono-label">Building</p><p class="stat-big">0450GARAGE</p><p class="stat-sub">My own restoration business, pre-launch and still building</p></div>
+        <div class="stat"><p class="mono-label">Certified</p><p class="stat-big">7-Day AI</p><p class="stat-sub">GrowthSchool challenge · <a href="https://api.growthschool.io/certificate/1d3146b3-02fd-4b5c-810c-7648c38de068" target="_blank" rel="noopener">verify certificate</a></p></div>
       </aside>
     </section>
 
-    <!-- TEJ: Dharma's AI agent (client: tej.js, server: api/chat.mjs) -->
+    <!-- SERVICES -->
+    <section id="services" class="section wrap">
+      <p class="mono-label">01 · Services</p>
+      <h2>What I can build <em>for your business.</em></h2>
+      <div class="cards services-cards">
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Websites</span></div>
+          <h3>Never miss an enquiry</h3>
+          <p>A fast, clean website for your brand or small business, with enquiry and WhatsApp forms that reach you instead of getting lost.</p>
+          <p class="stop"><strong>Example:</strong> this site, and the 0450GARAGE site in progress.</p>
+          <span class="card-links"><a href="#contact">Start an enquiry →</a></span>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">AI assistants</span></div>
+          <h3>An assistant that answers for your business</h3>
+          <p>An assistant trained on your business that answers customer questions with guardrails: it never quotes a price or makes a promise on your behalf.</p>
+          <p class="stop"><strong>Example:</strong> TEJ, live on this site below.</p>
+          <span class="card-links"><a href="#tej">Try TEJ ↓</a><a href="#contact">Start an enquiry →</a></span>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Automation</span></div>
+          <h3>Your inbox, sorted</h3>
+          <p>Enquiries categorised, first replies drafted for your approval, repetitive tasks handled. You approve before anything sends.</p>
+          <p class="stop"><strong>Example:</strong> the 0450 Enquiry Desk pattern, now running my Dharma Labs inbox.</p>
+          <span class="card-links"><a href="#contact">Start an enquiry →</a></span>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Stores &amp; APIs</span></div>
+          <h3>Online stores and backend APIs</h3>
+          <p>Where a website needs to sell or connect to other tools, I build the store or the backend behind it, with the same care for correctness.</p>
+          <p class="stop"><strong>Example:</strong> backend services at Verizon, now applied to small businesses.</p>
+          <span class="card-links"><a href="#contact">Start an enquiry →</a></span>
+        </article>
+      </div>
+      <p class="confirm-note">Pricing approach: [CONFIRM] — no prices are published here until Dharma confirms the wording.</p>
+    </section>
+
+    <!-- PROOF -->
+    <section id="proof" class="section wrap">
+      <p class="mono-label">02 · Proof</p>
+      <h2>Three builds, <em>honestly labelled.</em></h2>
+      <p class="body-lg narrow">My own builds, with their real status. The full archive of experiments, workbooks and agents is one click away.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><span class="mono-label">AI assistant</span><span class="status live">Live</span></div>
+          <h3>TEJ, my AI agent</h3>
+          <p>The assistant on this site. It answers questions about my work, can make mistakes, and never makes promises on my behalf.</p>
+          <span class="card-links"><a href="#tej">Ask TEJ ↓</a></span>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">Inbox automation</span><span class="status beta">In progress</span></div>
+          <h3>0450 Enquiry Desk</h3>
+          <p>Drafts the first reply to garage enquiries, sorts Gmail into 5 buckets, labels leads and saves drafts for review. Nothing is auto-sent. The same pattern now runs my Dharma Labs inbox.</p>
+          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532847568096206848/" target="_blank" rel="noopener">Read the post ↗</a></span>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="mono-label">AI advisor</span><span class="status live">Live</span></div>
+          <h3>Restoration Advisor</h3>
+          <p>An AI advisor that helps plan vehicle restorations: parts, costs and timelines.</p>
+          <span class="card-links"><a href="https://day-0-restoration-advisor.vercel.app/" target="_blank" rel="noopener">Try it live ↗</a><a href="https://github.com/dharmatejav-lab/0450garage-ai-challenge" target="_blank" rel="noopener">Code</a></span>
+        </article>
+      </div>
+      <div class="cta-row"><a href="building.html" class="pill pill-ghost">View all building →</a><a href="#contact" class="pill pill-primary">Start an enquiry →</a></div>
+    </section>
+
+    <!-- TEJ -->
     <section id="tej" class="section wrap tej">
       <div class="tej-intro">
-        <p class="mono-label">My agent</p>
+        <p class="mono-label">Try the proof</p>
         <h2>Meet TEJ, <em>my AI agent.</em></h2>
-        <p class="body-lg">Ask TEJ anything about my journey, 0450GARAGE or what I'm building. It knows my story and points you to the right place.</p>
+        <p class="body-lg">Ask TEJ what I can build for your business, or anything about my journey and 0450GARAGE. It knows my story and points you to the right place.</p>
         <ul class="tej-notes">
           <li>TEJ is an AI and can make mistakes.</li>
           <li>It only talks about me and my work, and never makes promises on my behalf.</li>
-          <li>For anything important, message me on <a href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/" target="_blank" rel="noopener">LinkedIn</a>.</li>
+          <li>For anything important, <a href="#contact">start an enquiry</a> or message me on <a href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/" target="_blank" rel="noopener">LinkedIn</a>.</li>
         </ul>
       </div>
       <div class="tej-panel" aria-label="Chat with TEJ">
@@ -127,13 +169,13 @@
           <button class="tej-reset" id="tej-reset" type="button" title="Start a new chat">New chat</button>
         </div>
         <div class="tej-log" id="tej-log" role="log" aria-live="polite">
-          <div class="msg bot"><p>Hi, I'm TEJ, Dharma's AI agent. Ask me about his story, 0450GARAGE or what he's building.</p></div>
+          <div class="msg bot"><p>Hi, I'm TEJ, Dharma's AI agent. Ask me what he can build for your business, or about his story, 0450GARAGE and what he's building.</p></div>
         </div>
         <div class="tej-chips" id="tej-chips">
-          <button type="button">What happened after the layoff?</button>
+          <button type="button">What can Dharma build for my business?</button>
+          <button type="button">How does the enquiry desk work?</button>
+          <button type="button">What won't the assistant do?</button>
           <button type="button">What is 0450GARAGE?</button>
-          <button type="button">What is Dharma building with AI?</button>
-          <button type="button">How can I connect with Dharma?</button>
         </div>
         <form class="tej-form" id="tej-form" autocomplete="off">
           <label class="sr-only" for="tej-input">Message TEJ</label>
@@ -143,389 +185,119 @@
       </div>
     </section>
 
-    <!-- STORY -->
+    <!-- TRUST / GUARDRAILS (old #agents and #manager anchors kept here) -->
+    <section id="agents" class="section wrap">
+      <span id="manager"></span>
+      <p class="mono-label">03 · Trust and guardrails</p>
+      <h2>Agents with <em>a stop line.</em></h2>
+      <p class="body-lg narrow">Every assistant and automation I build has a goal, tools, and one thing it will never do. That stop line is what makes it safe to run when nobody is watching.</p>
+      <ol class="steps">
+        <li><span class="mono-label">01</span><h3>Nothing auto-sends</h3><p>Replies are drafted for a person to approve. The AI does the busywork; you stay in charge of anything that matters.</p></li>
+        <li><span class="mono-label">02</span><h3>Never quotes or promises</h3><p>An assistant never quotes a price, a date or a promise on your behalf. It asks only for what is missing.</p></li>
+        <li><span class="mono-label">03</span><h3>Uncertain means human</h3><p>When it isn't sure, it hands off to a person instead of guessing. Code checks what the AI produces.</p></li>
+        <li><span class="mono-label">04</span><h3>Honest about limits</h3><p>TEJ can make mistakes and says so. Prototype work is labelled prototype, tested on made-up data where that is the truth.</p></li>
+      </ol>
+      <div class="cta-row"><a href="building.html?type=agents" class="pill pill-ghost">See the agents and their stop lines →</a><a href="#contact" class="pill pill-primary">Start an enquiry →</a></div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section wrap">
+      <p class="mono-label">04 · How working together works</p>
+      <h2>Small steps, <em>verified as we go.</em></h2>
+      <ol class="steps">
+        <li><span class="mono-label">01</span><h3>Enquiry</h3><p>Tell me the task you want handled and how you handle it today.</p></li>
+        <li><span class="mono-label">02</span><h3>Short call</h3><p>We talk through your business, your customers and what good looks like.</p></li>
+        <li><span class="mono-label">03</span><h3>Scoped proposal</h3><p>A clear scope before any build starts, so there are no surprises.</p></li>
+        <li><span class="mono-label">04</span><h3>Build in small steps</h3><p>Built and checked in small verified steps, with the guardrails agreed up front.</p></li>
+        <li><span class="mono-label">05</span><h3>Handover</h3><p>You get the working tool and know exactly what it will and won't do.</p></li>
+      </ol>
+      <p class="confirm-note">Process steps and any response-time wording: [CONFIRM]</p>
+    </section>
+
+    <!-- CREDIBILITY / STORY / GARAGE condensed -->
     <section id="story" class="section wrap split">
       <div>
-        <p class="mono-label">01 · The story</p>
-        <h2>From a layoff to <em>building my own thing.</em></h2>
+        <p class="mono-label">05 · Who you're dealing with</p>
+        <h2>Directly with me, <em>not an agency hand-off.</em></h2>
       </div>
       <div class="prose">
-        <p>I had spent the previous few years as a software engineer, learning, shipping and solving problems. Then, suddenly, I was without a job.</p>
-        <blockquote>I was jobless. And I didn't have a clear plan for what came next.</blockquote>
-        <p>So I tried everything. I applied for jobs and prepared for interviews. I looked at government exams and business ideas. I took courses, attended workshops, learned about AI and met new people. I started ideas, then reconsidered them, more times than I can count.</p>
-        <p>Some days felt productive. Others felt like I was going nowhere. But the time to think made one thing clear: maybe this period wasn't just about finding another job. Maybe it was a chance to explore what else I could build.</p>
+        <p>I spent nearly 4 years as a backend engineer at Verizon, growing from Engineer to SDE II and building production systems. Now I build websites, AI assistants and automations directly for small businesses, remotely and worldwide.</p>
+        <p>On December 19, 2025, my job ended without warning. I didn't have a clear plan, so I started building: AI experiments, 0450GARAGE, and Dharma Labs, documented in public. No polished success story. Just the real process, shared as it happens.</p>
+        <p id="garage"><strong>0450GARAGE</strong> is my own classic car and bike restoration business: pre-launch, still building, working through the business model, services, customers, location, operations and branding. The tools I offer you are the same patterns I'm building for it.</p>
+        <div class="cta-row">
+          <a href="story.html" class="pill pill-ghost">Read the full story →</a>
+          <a href="https://www.instagram.com/0450garage/" class="pill pill-ghost" target="_blank" rel="noopener">@0450garage</a>
+          <a href="#contact" class="pill pill-primary">Start an enquiry →</a>
+        </div>
       </div>
     </section>
 
-    <!-- 0450GARAGE -->
-    <section id="garage" class="section wrap">
-      <p class="mono-label">02 · Featured build</p>
-      <h2>0450GARAGE, <em>the idea that kept coming back.</em></h2>
-      <p class="body-lg narrow">Cars and motorcycles have always meant more to me than transportation. 0450GARAGE is a business, a brand and a place for people who share that passion.</p>
-      <ol class="steps">
-        <li><span class="mono-label">01</span><h3>The idea</h3><p>An automotive space built around restoration, craft and community.</p></li>
-        <li><span class="mono-label">02</span><h3>Making it real</h3><p>Working through the business model, services, customers, location, operations and branding.</p></li>
-        <li><span class="mono-label">03</span><h3>AI in the garage</h3><p>Building AI tools for it, starting with a restoration advisor.</p></li>
-        <li><span class="mono-label">04</span><h3>Still building</h3><p>Plenty of unknowns ahead. For the first time in a while, I'm excited about the process, not just the outcome.</p></li>
-      </ol>
-      <div class="cta-row">
-        <a href="https://day-0-restoration-advisor.vercel.app/" class="pill pill-primary" target="_blank" rel="noopener">Try the Restoration Advisor <span aria-hidden="true">↗</span></a>
-        <a href="https://www.instagram.com/0450garage/" class="pill pill-ghost" target="_blank" rel="noopener">@0450garage</a>
-      </div>
-    </section>
-
-    <!-- WHAT I'M BUILDING -->
+    <!-- LATEST (old #building and #log anchors kept here) -->
     <section id="building" class="section wrap">
-      <p class="mono-label">03 · What I'm building</p>
-      <h2>Experiments, projects, <em>lessons.</em></h2>
-      <p class="body-lg narrow">Maybe some ideas will work. Maybe some won't. I'll learn, adapt and keep building.</p>
-      <div class="cards-group">
-        <p class="mono-label group-label">7-Day AI Challenge</p>
-        <p class="group-note">Day 0 to Bonus Day 8, in order.</p>
-        <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 0</span><span class="status live">Live</span></div>
-          <h3>Restoration Advisor</h3>
-          <p>An AI advisor that helps plan vehicle restorations: parts, costs and timelines.</p>
-          <span class="card-links"><a href="https://day-0-restoration-advisor.vercel.app/" target="_blank" rel="noopener">Try it live ↗</a><a href="https://github.com/dharmatejav-lab/0450garage-ai-challenge" target="_blank" rel="noopener">Code</a><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7532330097148702720/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 1</span><span class="status live">Live</span></div>
-          <h3>Dharma Labs + TEJ</h3>
-          <p>This site, and TEJ, the assistant that answers questions about my work.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:share:7532643396474167297/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 2</span><span class="status beta">In progress</span></div>
-          <h3>0450 Enquiry Desk</h3>
-          <p>An AI assistant that drafts the first reply to garage enquiries, with an n8n workflow that sorts Gmail into 5 buckets, labels leads and saves drafts for review. Nothing is auto-sent. The same pattern now runs my Dharma Labs inbox.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532847568096206848/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 3</span><span class="status live">Shipped</span></div>
-          <h3>Second Life</h3>
-          <p>An 11-second 0450GARAGE ad made with free Krea and ElevenLabs credits.</p>
-          
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 4</span><span class="status live">Shipped</span></div>
-          <h3>Claude workspace</h3>
-          <p>A workspace with 5 connected tools, 7 built skills and 3 project briefs. Method in skills, context in projects.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-claudeai-share-7533518693780058112-e4eD/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 5</span><span class="status beta">Checkpoint</span></div>
-          <h3>Catch-up and checkpoint</h3>
-          <p>Finished Days 1 to 4, completed six quizzes, picked the strongest build and decided what stays. The strongest was the Day 2 Lead Desk, reused for the Dharma Labs inbox.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-aiautomation-share-7533941525102170112-nDvs/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 6</span><span class="status beta">In progress</span></div>
-          <h3>LinkedIn RAG app</h3>
-          <p>A local app that drafts LinkedIn posts in my voice. Notes supply the facts, past posts supply the voice, and nothing leaves my laptop. It still doesn't post for me.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534629237014728704/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">RAG</span><span class="status beta">Prototype</span></div>
-          <h3>0450GARAGE Support Agent</h3>
-          <p>An agent that answers garage enquiries only from a policy document and hands off to a human when it isn't sure. It saves a draft reply and never sends on its own.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Day 7</span><span class="status live">Shipped</span></div>
-          <h3>Six agents</h3>
-          <p>Three agents on Claude for my networking and files, and three in n8n for Dharma Labs enquiries. Each has a goal, tools and a line it won't cross.</p>
-          <span class="card-links"><a href="#agents">See the agents →</a><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-claudeai-share-7534884516998447104-xTVA/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Bonus Day 8</span><span class="status beta">Prototype</span></div>
-          <h3>Chief of Staff</h3>
-          <p>One manager agent in n8n that only routes. It sends each request to one of four specialists: research, lead scoring, enquiry logging, or a content-planning team.</p>
-          <span class="card-links"><a href="#manager">See the manager →</a></span>
-        </article>
-        </div>
-      </div>
-      <div class="cards-group">
-        <p class="mono-label group-label">Workbooks</p>
-        <p class="group-note">Twelve builds for 0450GARAGE, all tested on made-up data.</p>
-        <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 01</span><span class="status beta">Prototype</span></div>
-          <h3>Inbox Triage</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini sorts an enquiry email and drafts a reply only when it is safe. Code checks it, and I send anything myself.</p>
-          <p class="stop"><strong>Tested:</strong> four made-up emails: two drafts, two held with none. One fix overcorrected and a second rule fixed both. Reads a sheet, not Gmail.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 02</span><span class="status beta">Prototype</span></div>
-          <h3>Invoice Processing</h3>
-          <p>A sheet-based invoice checker for 0450GARAGE. AI extracts the fields, code checks them, and I approve any payment myself.</p>
-          <p class="stop"><strong>Tested:</strong> four made-up invoices, three held. My first check wrongly flagged the clean one over the word "bank". Not yet run through Make and Gemini.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:share:7537405313784717312/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 03</span><span class="status beta">Prototype</span></div>
-          <h3>Resume Screening</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini 2.5 Flash extracts only what is in the text, a code check in Review flags gaps, and I read every result. Make never sends an offer or a rejection.</p>
-          <p class="stop"><strong>Tested:</strong> four made-up resumes: one HIGH, two MEDIUM for human review, one LOW and not rejected. The first run for one candidate cut off with a parse error, and I re-ran all four. No real applications yet, and it reads a sheet, not an inbox.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7537787746321551360/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 04</span><span class="status beta">Prototype</span></div>
-          <h3>Parts-Dealer Tracker</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini drafts a parts enquiry per dealer from facts I have confirmed. A Review tab blocks prices and promises, and I send it myself.</p>
-          <p class="stop"><strong>Tested:</strong> four made-up dealers: two drafts, two held for research. Two deliberately bad drafts were blocked. No real dealers yet.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7536365953891250176/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 05</span><span class="status beta">Prototype</span></div>
-          <h3>Meeting Notes</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini turns a call transcript into labelled notes, a Review tab flags unclear or sensitive parts, and I read them before sharing.</p>
-          <p class="stop"><strong>Tested:</strong> one made-up call. The first run missed a to-do, and one added rule fixed it. A pasted transcript, not a recording.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7536647472513863681/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 06</span><span class="status beta">Prototype</span></div>
-          <h3>SEO Tracker</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini 2.5 Flash extracts only what is visible, a code check in Review flags sharp drops and missing fields, and I read every result. Make never publishes a page.</p>
-          <p class="stop"><strong>Tested:</strong> five made-up checks on 13 December 2026, India, mobile: one sharp drop, one domain not found with no rank invented, and two first-run trend labels corrected on re-test. The domain is planned, not confirmed registered, so the checks used stand-ins.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 07</span><span class="status beta">Prototype</span></div>
-          <h3>Executive Briefing</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini 2.5 Flash summarises only the items provided, a code check in Review flags major risks and uncertain sources, and I read it myself. Make never sends it.</p>
-          <p class="stop"><strong>Tested:</strong> six made-up items, 10 to 13 December 2026. Feeds were merged, no prices or dates were invented, and an uncertain rumour stayed uncertain. No real RSS feeds are connected, and the weekly cadence is planned, not running.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 08</span><span class="status beta">Prototype</span></div>
-          <h3>Email to Tasks</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini pulls a task from an email, a Review tab checks it, and only a clean one becomes a Notion task.</p>
-          <p class="stop"><strong>Tested:</strong> four made-up emails: one task, one ignored, two held. My first check wrongly passed all four, so I moved the parsing into the sheet.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 09</span><span class="status beta">Prototype</span></div>
-          <h3>Feedback Analyser</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini 2.5 Flash analyses only the comment provided, a code check in Review flags high urgency and human review, and I read the held ones. Make never replies, and the original comment is never edited.</p>
-          <p class="stop"><strong>Tested:</strong> five made-up comments: two logged, three held for a person, including a safety comment. Nothing arrives on its own, I copy each comment in, and no live connection is built.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 10</span><span class="status beta">Prototype</span></div>
-          <h3>Ad Copy Generator</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini writes three ad options from a brief, a Review tab checks them, and I approve anything. Nothing is published.</p>
-          <p class="stop"><strong>Tested:</strong> four made-up briefs. Invented claims stayed out, but Gemini called me an "Expert" until I added the word to my check. No live ads.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7536980642874413069/" target="_blank" rel="noopener">Read the post ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 11</span><span class="status beta">Prototype</span></div>
-          <h3>Competitor SWOT</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini 2.5 Flash uses only the sources provided, a code check in Review flags claims-only runs, conflicts and low information, and I read every SWOT. Make never publishes it.</p>
-          <p class="stop"><strong>Tested:</strong> two fictional workshops from made-up sources, with points labelled FACT, CLAIM or IMPLICATION. A conflicting staff count was left unknown, not picked as true. No real workshop or review yet.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Workbook 12</span><span class="status beta">Prototype</span></div>
-          <h3>Content Repurposing Engine</h3>
-          <p>A Make scenario for 0450GARAGE. Gemini drafts an Instagram and a LinkedIn version of an approved story, and a Review tab blocks prices, timelines and stock claims.</p>
-          <p class="stop"><strong>Tested:</strong> made-up stories: one of three drafts passed and code blocked the other two. Blocked drafts still need regenerating by hand.</p>
-          <span class="card-links"><a href="https://www.linkedin.com/feed/update/urn:li:share:7536021938335518720/" target="_blank" rel="noopener">Read the post ↗</a><a href="https://www.linkedin.com/feed/update/urn:li:share:7536360356487614464/" target="_blank" rel="noopener">Follow-up ↗</a></span>
-        </article>
-        </div>
-      </div>
-      <div class="cards-group">
-        <p class="mono-label group-label">Other projects</p>
-        <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Brand</span><span class="status beta">In progress</span></div>
-          <h3>0450GARAGE site</h3>
-          <p>The brand and web presence for the garage: services, process and builds.</p>
-          <span class="card-links"><a href="https://github.com/dharmatejav-lab/0450garage-restoration" target="_blank" rel="noopener">View build ↗</a></span>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">AI</span><span class="status beta">In progress</span></div>
-          <h3>Accessories Assistant</h3>
-          <p>An AI assistant that helps riders and drivers find the right accessories.</p>
-          <span class="card-links"><a href="#feed">Follow along →</a></span>
-        </article>
-        </div>
-      </div>
-</section>
-
-    <!-- AGENTS -->
-    <section id="agents" class="section wrap">
-      <p class="mono-label">04 · Agents</p>
-      <h2>Agents with <em>a stop line.</em></h2>
-      <p class="body-lg narrow">Day 7 of the 7-Day AI Challenge was about giving AI a goal instead of a prompt. Each of these six agents has a goal, tools, and one thing it will never do. That stop line is what makes it safe to run when nobody is watching.</p>
-
-      <p class="cta-row"><a class="pill pill-ghost" href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-claudeai-share-7534884516998447104-xTVA/" target="_blank" rel="noopener">Read the Day 7 post <span aria-hidden="true">↗</span></a></p>
-
-      <p class="mono-label agents-sub">Claude agents · networking and files</p>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Nightly</span><span class="status live">Live</span></div>
-          <h3>Networking Drafter</h3>
-          <p>Finds new intros in the GrowthSchool community that include a LinkedIn link and drafts a personal connection note for each.</p>
-          <p class="stop"><strong>Stop line:</strong> it drafts. It never sends.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Morning</span><span class="status live">Live</span></div>
-          <h3>Networking Sender</h3>
-          <p>Sends only the notes I've ticked, after checking the profile name matches. 13 connection requests so far, and I reviewed every note first.</p>
-          <p class="stop"><strong>Stop line:</strong> it stops on a CAPTCHA or a weekly-limit warning.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Weekly</span><span class="status beta">In progress</span></div>
-          <h3>Drive Organiser</h3>
-          <p>Sorts loose files in my Google Drive into 7 home folders. The Drive connector can refuse to move files it didn't create, so it still falls back to clicking through Drive.</p>
-          <p class="stop"><strong>Stop line:</strong> it never deletes anything. It only lists what could be trashed.</p>
-        </article>
-      </div>
-
-      <p class="mono-label agents-sub">n8n agents · the Dharma Labs inbox</p>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Daily · 10am</span><span class="status beta">Prototype</span></div>
-          <h3>Daily Research Agent</h3>
-          <p>Finds the top 5 AI and small-business automation stories each morning and saves them as a draft email. Its first run invented stories because the search returned nothing, so it now uses only real results.</p>
-          <p class="stop"><strong>Stop line:</strong> it saves a draft, never sends, and says so when it finds nothing real.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Per enquiry</span><span class="status beta">Prototype</span></div>
-          <h3>Lead Scoring Agent</h3>
-          <p>Scores each website enquiry out of 100, checks what is public about the business, and drafts a reply for me. The AI judges; code does the maths and applies the caps.</p>
-          <p class="stop"><strong>Stop line:</strong> the draft comes to me only. It never contacts the lead.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="mono-label">Per enquiry</span><span class="status beta">Prototype</span></div>
-          <h3>Enquiry Logging Agent</h3>
-          <p>Logs every enquiry as one row with urgency, category and a one-line summary. Code checks every field before anything is written.</p>
-          <p class="stop"><strong>Stop line:</strong> insert-only, with no email actions at all.</p>
-        </article>
-      </div>
-
-      <p id="manager" class="mono-label agents-sub">Manager agent · bonus Day 8</p>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="mono-label">On request</span><span class="status beta">Prototype</span></div>
-          <h3>Chief of Staff</h3>
-          <p>Reads a request and routes it to research, lead scoring, enquiry logging, or a content-planning team of three angle agents. It has no tools of its own, and each specialist has a note on when to call it and when not to.</p>
-          <p class="stop"><strong>Stop line:</strong> it only routes. Nothing it manages can send email, edit or delete, and the only write is one row added to the enquiry log.</p>
-          <p class="stop"><strong>Fixed, and still rough:</strong> the planner used to skip one of its three angle agents. The content team is now its own workflow that always runs all three. But the news angle often finds nothing and the enquiry log is empty, so its plans lean on my own past work.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- BUILD LOG -->
-    <section id="log" class="section wrap">
-      <p class="mono-label">05 · Build log</p>
+      <span id="log"></span>
+      <p class="mono-label">06 · Latest from the lab</p>
       <h2>Notes from <em>the journey.</em></h2>
-      <ul class="log">
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7537787746321551360/" target="_blank" rel="noopener">Workbook 03: four resumes, none decided by AI</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7537738487270387712/" target="_blank" rel="noopener">AI Orchestrator Program · Day 0: Write me a LinkedIn post</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:share:7537405313784717312/" target="_blank" rel="noopener">Workbook 02: an invoice checker where the word "bank" flagged the clean invoice</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:share:7537200907269255169/" target="_blank" rel="noopener">Masai AI Residency, Session 3 (Lab): write the PRD before any code</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 01: inbox triage where fixing one miss broke another</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7536980642874413069/" target="_blank" rel="noopener">Workbook 10: ad copy that kept invented claims out, but called me an expert anyway</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7536647472513863681/" target="_blank" rel="noopener">Workbook 05: meeting notes that missed a to-do the first time, fixed with one rule</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="#building">Workbook 08: email to tasks, where a check I hadn't tested said all good and was wrong</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7536365953891250176/" target="_blank" rel="noopener">Workbook 04: a parts-dealer tracker that drafts the enquiry and never promises a price</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:share:7536021938335518720/" target="_blank" rel="noopener">Workbook 12: the AI drafts, the code enforces. A content engine for 0450GARAGE</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_generativeai-rag-llm-share-7535704765138227201-E1wM/" target="_blank" rel="noopener">Masai AI Residency, Session 2: hallucination, RAG limits and structured output</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-growthschool-share-7535700037104812032-izqm/" target="_blank" rel="noopener">7-Day AI Challenge complete: certificate from GrowthSchool</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-generativeai-share-7535342093104259072--c92/" target="_blank" rel="noopener">Masai AI Residency, Session 1: LLMs, agents and why long chains fail</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="#manager">Bonus Day 8: one manager that routes my agent team, and what broke on the way</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-claudeai-share-7534884516998447104-xTVA/" target="_blank" rel="noopener">Day 7: six agents, each with a goal and a line it won't cross</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534629237014728704/" target="_blank" rel="noopener">Day 6: my first RAG draft sounded generic, so I taught it my voice</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-dharmalabs-aiagents-share-7534469485970411520-Y3ZP/" target="_blank" rel="noopener">Dharma Labs gets its own home: dharmalabs.in</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_rag-buildinpublic-ai-share-7534180784463732736-Tf2w/" target="_blank" rel="noopener">A local RAG app to draft LinkedIn posts in my own voice</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_googlecloud-gemini-agentstudio-share-7534147574321205249-XCNv/" target="_blank" rel="noopener">Lab 3: prototyping an assistant in Gemini Agent Studio</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-aiautomation-share-7533941525102170112-nDvs/" target="_blank" rel="noopener">Day 5: catch-up, checkpoint and picking what stays</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-googlecloud-gemini-share-7533794923876327424-argE/" target="_blank" rel="noopener">Lab 1: Google Cloud Technical Series, hands-on with Gemini</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2026</time><a href="https://www.linkedin.com/posts/dharma-teja-v-5573b61ba_buildinpublic-aiagents-claudeai-share-7533518693780058112-e4eD/" target="_blank" rel="noopener">Day 4: a Claude workspace with connected tools and skills</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Nov 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7533012669566668800/" target="_blank" rel="noopener">Hands-on AI session: specific prompts, skills and local models</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Nov 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532847568096206848/" target="_blank" rel="noopener">Day 2: an enquiry desk that drafts replies in my garage inbox</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Nov 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532713490378100736/" target="_blank" rel="noopener">Day 1: a 4-file workspace to keep AI builds on track</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Nov 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532643399427080192/" target="_blank" rel="noopener">Day 1: Dharma Labs and TEJ go live</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Nov 2026</time><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532330098323124224/" target="_blank" rel="noopener">Day 0: same model, better context, better answers</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Nov 2026</time><a href="#story">Welcome to Dharma Labs</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Nov 2026</time><a href="https://github.com/dharmatejav-lab/0450garage-ai-challenge" target="_blank" rel="noopener">Day 0: the 0450GARAGE AI challenge</a><span class="arrow">→</span></li>
-        <li><time class="mono-label">Dec 2025</time><a href="#story">The day the job ended</a><span class="arrow">→</span></li>
-      </ul>
+      <ul class="log" id="latest-list"></ul>
+      <div class="cta-row"><a href="building.html" class="pill pill-ghost">View all building →</a></div>
     </section>
 
-    <!-- FEED: posts come from feed.js -->
-    <section id="feed" class="section">
-      <div class="wrap">
-        <p class="mono-label">06 · On the feed</p>
-        <h2>Latest from LinkedIn <em>&amp; Instagram.</em></h2>
-        <p class="body-lg narrow">What I'm sharing as I build. Hover to pause, click any post to open it.</p>
-      </div>
-      <div class="marquee" aria-label="Latest social posts"><div class="marquee-inner" id="feed-track"></div></div>
-      <div class="wrap feed-follow">
-        <a class="pill pill-ghost" href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-linkedin"/></svg>LinkedIn</a>
-        <a class="pill pill-ghost" href="https://www.instagram.com/dharma_vinnakota/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-instagram"/></svg>@dharma_vinnakota</a>
-        <a class="pill pill-ghost" href="https://www.instagram.com/0450garage/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-instagram"/></svg>@0450garage</a>
+    <!-- FAQ -->
+    <section id="faq" class="section wrap">
+      <p class="mono-label">07 · Questions</p>
+      <h2>Before you <em>start an enquiry.</em></h2>
+      <div class="faq">
+        <details><summary>What does it cost?</summary><p>[CONFIRM] Pricing approach to be confirmed by Dharma. No prices are published here yet; scope is agreed before any build starts.</p></details>
+        <details><summary>How long does it take?</summary><p>[CONFIRM] Timelines depend on scope and are agreed in the proposal, not promised here.</p></details>
+        <details><summary>Do I need a new website?</summary><p>Not always. An assistant or inbox automation can often sit on what you already have. Tell me what you use today in the enquiry and I'll say honestly what fits.</p></details>
+        <details><summary>Is my data safe?</summary><p>Assistants answer only from what you approve, uncertain cases hand off to a person, and nothing is sent without approval. Enquiry details from this site are used only to respond to you.</p></details>
+        <details><summary>What if the AI gets it wrong?</summary><p>It can. That is why replies are drafts for approval, code checks the output, and the assistant never quotes a price or makes a promise. TEJ on this site works the same way.</p></details>
+        <details><summary>Do you work remotely?</summary><p>Yes, remotely and worldwide. You deal with me directly.</p></details>
+        <details><summary>What happens after handover?</summary><p>[CONFIRM] Support and handover terms to be confirmed by Dharma.</p></details>
       </div>
     </section>
 
-    <!-- CONTACT: enquiry form, sent by contact.js -->
+    <!-- ENQUIRY -->
     <section id="contact" class="section wrap split contact">
       <div>
-        <p class="mono-label">07 · Work with me</p>
+        <p class="mono-label">08 · Start an enquiry</p>
         <h2>Have something to build? <em>Let's talk.</em></h2>
-        <p class="body-lg">I build practical AI tools for small businesses, the same way I'm building them for 0450GARAGE. Tell me what you need and I'll reply by email.</p>
-        <ul class="services">
-          <li><span class="mono-label">01</span><div><h3>AI assistants &amp; chatbots</h3><p>An assistant that knows your business and answers for it, like TEJ on this site.</p></div></li>
-          <li><span class="mono-label">02</span><div><h3>AI workflows &amp; automation</h3><p>Inbox sorting, first-reply drafts and repetitive tasks, like the 0450 Enquiry Desk.</p></div></li>
-          <li><span class="mono-label">03</span><div><h3>Websites</h3><p>Fast, clean sites for a brand or a small business.</p></div></li>
-          <li><span class="mono-label">04</span><div><h3>Collaborations &amp; talks</h3><p>Building in public, AI experiments, or life after a layoff.</p></div></li>
+        <p class="body-lg">Tell me the task you want handled and how you handle it today. Your enquiry comes to me, and any reply is drafted for my approval first — nothing is auto-sent to you.</p>
+        <ul class="tej-notes">
+          <li>No prices or timelines are promised on this page. [CONFIRM]</li>
+          <li>WhatsApp or email alternatives: [CONFIRM] contact details to be confirmed for publication.</li>
+          <li>Prefer LinkedIn? <a href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/" target="_blank" rel="noopener">Message me there</a>.</li>
         </ul>
       </div>
       <form class="enquiry card" id="enquiry-form" novalidate>
         <div class="field-row">
-          <label class="field"><span class="mono-label">Name</span><input name="name" type="text" autocomplete="name" maxlength="100" required /></label>
-          <label class="field"><span class="mono-label">Email</span><input name="email" type="email" autocomplete="email" maxlength="150" required /></label>
+          <label class="field"><span class="mono-label">Name *</span><input name="name" type="text" autocomplete="name" maxlength="100" required /></label>
+          <label class="field"><span class="mono-label">Business</span><input name="business" type="text" autocomplete="organization" maxlength="120" /></label>
         </div>
-        <div class="field-row">
-          <label class="field"><span class="mono-label">Phone (optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="30" /></label>
-          <label class="field"><span class="mono-label">Business (optional)</span><input name="business" type="text" autocomplete="organization" maxlength="120" /></label>
-        </div>
+        <label class="field"><span class="mono-label">Contact — email or WhatsApp *</span><input name="contact" type="text" autocomplete="email" maxlength="150" required placeholder="you@example.com or +91 …" /></label>
         <label class="field"><span class="mono-label">What do you need?</span>
-          <select name="service" required>
-            <option value="" selected disabled>Choose one</option>
-            <option>AI assistant or chatbot</option>
-            <option>AI workflow or inbox automation</option>
-            <option>Website</option>
-            <option>Collaboration or talk</option>
+          <select name="service">
+            <option value="" selected>Choose one (optional)</option>
+            <option>Website with enquiry forms</option>
+            <option>AI assistant for my business</option>
+            <option>Inbox / enquiry automation</option>
+            <option>Online store or backend API</option>
             <option>Something else</option>
           </select>
         </label>
-        <div class="field-row">
-          <label class="field"><span class="mono-label">Budget (optional)</span>
-            <select name="budget">
-              <option value="">Not sure yet</option>
-              <option>Under ₹25,000</option>
-              <option>₹25,000 – ₹75,000</option>
-              <option>₹75,000 – ₹2,00,000</option>
-              <option>Above ₹2,00,000</option>
-            </select>
-          </label>
-          <label class="field"><span class="mono-label">Timeline (optional)</span>
-            <select name="timeline">
-              <option value="">Flexible</option>
-              <option>As soon as possible</option>
-              <option>Within a month</option>
-              <option>1–3 months</option>
-            </select>
-          </label>
-        </div>
-        <label class="field"><span class="mono-label">Tell me about it</span><textarea name="message" rows="5" maxlength="3000" required placeholder="What are you trying to do, and what's getting in the way?"></textarea></label>
+        <label class="field"><span class="mono-label">What task do you want handled? *</span><textarea name="task" rows="4" maxlength="3000" required placeholder="What are you trying to do, and what's getting in the way?"></textarea></label>
+        <label class="field"><span class="mono-label">How do you handle it today?</span><textarea name="today" rows="3" maxlength="2000" placeholder="For example: I reply to every WhatsApp and email myself, late at night."></textarea></label>
         <label class="hp" aria-hidden="true">Leave this empty<input name="_honey" type="text" tabindex="-1" autocomplete="off" /></label>
         <div class="enquiry-foot">
           <button class="pill pill-primary" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
           <p class="enquiry-status" id="enquiry-status" role="status" aria-live="polite"></p>
         </div>
+        <p class="confirm-note">Confirmation wording and response time: [CONFIRM]</p>
       </form>
     </section>
 
-    <!-- FOLLOW -->
+    <!-- FOLLOW (old #feed anchor kept here) -->
     <section id="follow" class="section wrap center">
+      <span id="feed"></span>
       <p class="mono-label">Build · Learn · Experiment · Repeat</p>
       <h2>Follow <em>the journey.</em></h2>
       <p class="body-lg narrow">I'm sharing the experiments, failures and lessons as they happen. Come along.</p>
@@ -540,26 +312,23 @@
 
   <footer class="footer wrap">
     <a href="#top" class="logo" aria-label="Dharma Labs, back to top"><img class="logo-img sm on-light" src="assets/brand/logo-light.png" alt="Dharma Labs" width="146" height="30" /><img class="logo-img sm on-dark" src="assets/brand/logo-dark.png" alt="" aria-hidden="true" width="146" height="30" /></a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="building.html">Building</a>
+      <a href="story.html">Story</a>
+      <a href="#tej">Ask TEJ</a>
+      <a href="https://www.linkedin.com/in/dharma-teja-v-5573b61ba/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/dharma_vinnakota/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.instagram.com/0450garage/" target="_blank" rel="noopener">@0450garage</a>
+      <a href="https://github.com/dharmatejav-lab" target="_blank" rel="noopener">GitHub</a>
+    </nav>
     <span class="mono-label">© <span id="year"></span> · The job ended. The journey didn't.</span>
   </footer>
 
-  <script src="feed.js"></script>
+  <script src="entries.js"></script>
+  <script src="home.js"></script>
   <script src="bg.js"></script>
   <script src="tej.js"></script>
   <script src="contact.js"></script>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    // Theme toggle
-    document.getElementById('theme-toggle').addEventListener('click', () => {
-      const root = document.documentElement;
-      const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-      root.dataset.theme = dark ? 'light' : 'dark';
-      try { localStorage.setItem('dl-theme', root.dataset.theme); } catch (e) {}
-      window.dispatchEvent(new Event('themechange'));
-    });
-    // Reveal on scroll
-    const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 });
-    document.querySelectorAll('.card, .steps li, .log li, .stat').forEach(el => { el.classList.add('reveal'); io.observe(el); });
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>
