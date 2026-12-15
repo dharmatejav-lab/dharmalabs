@@ -20,10 +20,10 @@ const tejPrompt = read("lib/tej-prompt.mjs");
 // 4. Archive counts
 const counts = {};
 for (const e of entries) counts[e.type] = (counts[e.type] || 0) + 1;
-check("archive has 41 entries", entries.length === 41, JSON.stringify(counts));
-check("type counts 9/12/7/11/2",
+check("archive has 47 entries", entries.length === 47, JSON.stringify(counts));
+check("type counts 9/12/7/16/3",
   counts.challenge === 9 && counts.workbooks === 12 && counts.agents === 7 &&
-  counts.sessions === 11 && counts.other === 2);
+  counts.sessions === 16 && counts.other === 3);
 check("no duplicate slugs", new Set(entries.map((e) => e.slug)).size === entries.length);
 check("Chief of Staff appears once", entries.filter((e) => e.title === "Chief of Staff").length === 1);
 
@@ -57,6 +57,11 @@ check("TEJ prompt refuses prices/promises and routes to enquiry",
 // 10. Latest list is data-driven and capped
 check("latest list rendered from entries, capped at 5",
   read("public/home.js").includes("slice(0, 5)") && index.includes('id="latest-list"'));
+const latest5 = [...entries].sort((a, b) => b.sort - a.sort).slice(0, 5).map((e) => e.slug);
+check("latest 5 are the Dec 14-15 LinkedIn updates",
+  JSON.stringify(latest5) === JSON.stringify(["0450-enquiry-desk", "chefcart",
+    "ai-orchestrator-program-day-1", "masai-ai-residency-session-5",
+    "dharma-labs-site-client-first"]), latest5.join(", "));
 
 // 11. Mobile basics
 check("viewport meta on all pages", [index, building, story].every((h) => h.includes('name="viewport"')));
