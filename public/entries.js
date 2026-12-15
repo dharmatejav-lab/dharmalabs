@@ -67,14 +67,18 @@ window.DL_ENTRIES = [
     "type": "challenge",
     "series": "Day 2",
     "date": "Nov 2026",
-    "sort": 330,
+    "sort": 418,
     "status": "In progress",
-    "summary": "An AI assistant that drafts the first reply to garage enquiries, with an n8n workflow that sorts Gmail into 5 buckets, labels leads and saves drafts for review. Nothing is auto-sent. The same pattern now runs my Dharma Labs inbox.",
-    "detail": "",
+    "summary": "An AI assistant that drafts the first reply to garage enquiries, sorts Gmail into 5 buckets, labels leads and saves drafts for review. Nothing is auto-sent. The same pattern now runs my Dharma Labs inbox.",
+    "detail": "Update, 15 December 2026: my n8n trial ended, so I rebuilt the nine inbox workflows elsewhere. The inbox is now checked twice daily, at 10am and 4pm, and nothing sends without my approval. The first day of runs is still unproven.",
     "links": [
       {
         "label": "Read the post ↗",
         "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532847568096206848/"
+      },
+      {
+        "label": "Read the update ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538511133582729216/"
       }
     ],
     "featured": true
@@ -269,11 +273,16 @@ window.DL_ENTRIES = [
     "type": "workbooks",
     "series": "Workbook 06",
     "date": "Dec 2026",
-    "sort": 406,
+    "sort": 413,
     "status": "Prototype",
     "summary": "A Make scenario for 0450GARAGE. Gemini 2.5 Flash extracts only what is visible, a code check in Review flags sharp drops and missing fields, and I read every result. Make never publishes a page.",
     "detail": "Tested: five made-up checks on 13 December 2026, India, mobile: one sharp drop, one domain not found with no rank invented, and two first-run trend labels corrected on re-test. The domain is planned, not confirmed registered, so the checks used stand-ins.",
-    "links": []
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538102020327780352/"
+      }
+    ]
   },
   {
     "slug": "executive-briefing",
@@ -667,6 +676,120 @@ window.DL_ENTRIES = [
       {
         "label": "Follow along →",
         "url": "/#feed"
+      }
+    ]
+  },
+  {
+    "slug": "masai-ai-residency-session-4",
+    "title": "Masai AI Residency, Session 4",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 411,
+    "status": "Note",
+    "summary": "Masai AI Residency, Session 4: prompt first, spec later is the problem. Write the spec and PRD first, test extensibility, set explicit design rules, layer the architecture, get cardinality and schema right, plus Git basics.",
+    "detail": "",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7537448770272337920/"
+      }
+    ]
+  },
+  {
+    "slug": "be10x-ai-tools-workshop",
+    "title": "Be10x AI Tools workshop",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 412,
+    "status": "Note",
+    "summary": "Completed Be10x's one-day AI Tools workshop and received the certificate. A tool is only useful when it touches real work, not when it is collected.",
+    "detail": "",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537798478983446528/"
+      }
+    ]
+  },
+  {
+    "slug": "dharma-labs-site-client-first",
+    "title": "Dharma Labs site, client-first",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 414,
+    "status": "Note",
+    "summary": "Restructured dharmalabs.in so the home page leads with the offer for small businesses: services as outcomes, three honestly labelled proof builds, a filterable Building archive, a guardrails section and a short enquiry form with approval-first replies.",
+    "detail": "Shipped as v2 after a PRD with before and after, the old site preserved as branch v1 and a preview approved before production. Pricing and contact questions were still open at posting, marked [CONFIRM] rather than invented.",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538154826610679808/"
+      }
+    ]
+  },
+  {
+    "slug": "masai-ai-residency-session-5",
+    "title": "Masai AI Residency, Session 5",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 415,
+    "status": "Note",
+    "summary": "Masai AI Residency, Session 5: Git for AI coding agents. Commit, push, clone, forks and pull requests, feature branches, fast-forward versus merge commits, and rebase first, then merge. The pull request stays a human gate.",
+    "detail": "",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538230145254469632/"
+      }
+    ]
+  },
+  {
+    "slug": "ai-orchestrator-program-day-1",
+    "title": "AI Orchestrator Program · Day 1",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 416,
+    "status": "Note",
+    "summary": "Outskill AI Orchestrator Day 1: write the brief for the decision, make the AI show its working, and keep judgement in charge. One honest update a day for 7 days.",
+    "detail": "",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538288007284469761/"
+      }
+    ]
+  },
+  {
+    "slug": "chefcart",
+    "title": "ChefCart — Masai Evaluation 1",
+    "type": "other",
+    "series": "Masai Evaluation 1",
+    "date": "Dec 2026",
+    "sort": 417,
+    "status": "In progress",
+    "summary": "A kitchen-appliances store built for Masai Evaluation 1 after the brief replaced the store I had prepared. Live with 31 appliances across 6 types, planned with a PRD before prompting.",
+    "detail": "Tested: cart maths, the extended warranty, stock dropping 5 to 4 after an order, empty-cart checkout blocked, and a shopper getting 403 at admin. Admin add-product is not yet verified live and submission is still ahead, so built is not tested.",
+    "links": [
+      {
+        "label": "Try it live ↗",
+        "url": "https://chefcart-sable.vercel.app/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/dharmatejav-lab/chefcart"
+      },
+      {
+        "label": "Read the post: wrong store ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538087081965830144/"
+      },
+      {
+        "label": "Read the post: built is not tested ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538436787401076737/"
       }
     ]
   }
