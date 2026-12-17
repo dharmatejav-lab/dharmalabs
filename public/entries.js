@@ -792,5 +792,17 @@ window.DL_ENTRIES = [
         "url": "https://www.linkedin.com/feed/update/urn:li:share:7538436787401076737/"
       }
     ]
+  },
+  {
+    "slug": "masai-ai-residency-session-6",
+    "title": "Masai AI Residency, Session 6",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 419,
+    "status": "Note",
+    "summary": "Masai AI Residency, Session 6: Claude built the store, I checked every step. Loomline, a clothing storefront, built from a PRD in small steps: home, auth, products, cart, checkout, orders.",
+    "detail": "Honest flaw: the product data was mock data, and DummyJSON sent makeup items for a clothing store. Deployment ran out of time and payments are not built yet. Nothing here takes real money.",
+    "links": []
   }
 ];
