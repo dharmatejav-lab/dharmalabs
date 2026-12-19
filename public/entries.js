@@ -804,5 +804,17 @@ window.DL_ENTRIES = [
     "summary": "Masai AI Residency, Session 6: Claude built the store, I checked every step. Loomline, a clothing storefront, built from a PRD in small steps: home, auth, products, cart, checkout, orders.",
     "detail": "Honest flaw: the product data was mock data, and DummyJSON sent makeup items for a clothing store. Deployment ran out of time and payments are not built yet. Nothing here takes real money.",
     "links": []
+  },
+  {
+    "slug": "ai-tinkerers-bengaluru",
+    "title": "AI Tinkerers Bengaluru, main stage",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 420,
+    "status": "Note",
+    "summary": "My first public talk, at AI Tinkerers Bengaluru: a chief of staff with stop lines. What my AI assistant is not allowed to do, and why a human approves anything that sends, posts or pays.",
+    "detail": "The stop lines are the product. Draft, do not send. Never invent a fact. Stop means stop. The assistant does the work, I keep the decision.",
+    "links": []
   }
 ];
