@@ -773,7 +773,7 @@ window.DL_ENTRIES = [
     "sort": 417,
     "status": "In progress",
     "summary": "A kitchen-appliances store built for Masai Evaluation 1 after the brief replaced the store I had prepared. Live with 31 appliances across 6 types, planned with a PRD before prompting.",
-    "detail": "Tested: cart maths, the extended warranty, stock dropping 5 to 4 after an order, empty-cart checkout blocked, and a shopper getting 403 at admin. Admin add-product is not yet verified live and submission is still ahead, so built is not tested.",
+    "detail": "Tested: cart maths, the extended warranty, stock dropping 5 to 4 after an order, empty-cart checkout blocked, and a shopper getting 403 at admin. Admin add and edit tested on 19 December 2026. Submitted on 16 December 2026, with the live demo on 19 December.",
     "links": [
       {
         "label": "Try it live ↗",
@@ -790,6 +790,109 @@ window.DL_ENTRIES = [
       {
         "label": "Read the post: built is not tested ↗",
         "url": "https://www.linkedin.com/feed/update/urn:li:share:7538436787401076737/"
+      }
+    ]
+  }
+,
+  {
+    "slug": "masai-ai-residency-session-6",
+    "title": "Masai AI Residency, Session 6",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 419,
+    "status": "Note",
+    "summary": "Built Loomline, a clothing storefront, from a PRD: Next.js frontend, FastAPI and MongoDB backend, auth with hashed passwords, cart, checkout and orders checked step by step.",
+    "detail": "Honest status: mock product data, deployment ran out of time, and payments are not built yet. Nothing takes real money.",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538595500216713216/"
+      }
+    ]
+  },
+  {
+    "slug": "ai-orchestrator-program-day-2",
+    "title": "AI Orchestrator Program · Day 2",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 420,
+    "status": "Note",
+    "summary": "Outskill AI Orchestrator Day 2: skills, connectors and plugins across Antigravity, Claude and ChatGPT. A model without tools is a chef without a kitchen.",
+    "detail": "Connectors work through MCP and writing needs approval. A skill is a reusable markdown rulebook: repeat a task three times, make it a skill.",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538809927088324608/"
+      }
+    ]
+  },
+  {
+    "slug": "ai-tinkerers-bengaluru-talk",
+    "title": "AI Tinkerers Bengaluru talk",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 421,
+    "status": "Note",
+    "summary": "Main-stage speaker at AI Tinkerers Bengaluru on 17 December 2026, my first public talk: a chief of staff with stop lines. Everyone demos what their agent can do; I demoed what mine is not allowed to do.",
+    "detail": "The stop lines: draft, don't send. Ask before sending, quoting, submitting, publishing or deleting. Never invent a fact, price or availability.",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7538949768450977792/"
+      }
+    ]
+  },
+  {
+    "slug": "ai-orchestrator-program-day-3",
+    "title": "AI Orchestrator Program · Day 3",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 422,
+    "status": "Note",
+    "summary": "Outskill AI Orchestrator Day 3: three workflows in three tools, a churn dashboard, a strategy deck and a job search. A prompt gives one good output; a workflow gives the same output every time.",
+    "detail": "Honest flaw: I build skills fast but do not always rerun them on a new case to prove they hold.",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7539183830260428800/"
+      }
+    ]
+  },
+  {
+    "slug": "ai-orchestrator-program-day-4",
+    "title": "AI Orchestrator Program · Day 4",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 423,
+    "status": "Note",
+    "summary": "Outskill AI Orchestrator Day 4: image and video generation. Two 10-second clips became a 20-second ad.",
+    "detail": "Brief, hooks and storyboard before generating. First three seconds to spark curiosity, a reusable character sheet for consistency, and validate at low resolution before spending video credits.",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7539540497325805568/"
+      }
+    ]
+  },
+  {
+    "slug": "ai-orchestrator-program-day-5",
+    "title": "AI Orchestrator Program · Day 5",
+    "type": "sessions",
+    "series": "Sessions & notes",
+    "date": "Dec 2026",
+    "sort": 424,
+    "status": "Note",
+    "summary": "Outskill AI Orchestrator Day 5: vibe coding and voice agents, two website prototypes and one AI Mentor answering in chat and voice. A redesign that looks better but converts the same is decoration.",
+    "detail": "Honest status: the combined app was still building when the session moved on.",
+    "links": [
+      {
+        "label": "Read the post ↗",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7539898616560381952/"
       }
     ]
   }
